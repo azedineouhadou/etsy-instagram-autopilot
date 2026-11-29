@@ -1,0 +1,43 @@
+{
+  "template": "carousel",
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "New: Monochrome coloring book",
+      "headline": "One marker is all you need",
+      "subline": "50 inspirational word pages, one color",
+      "image": "mockups/mockup-2.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "1. HOPE, with a butterfly and a sunrise",
+      "image": "interior/4.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "2. BREATHE, over a calm river and a low sun",
+      "image": "interior/6.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "3. DREAM, under a crescent moon",
+      "image": "interior/5.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "4. The dots show where to fill. 25 of each style",
+      "image": "mockups/mockup-3.jpg"
+    },
+    {
+      "kind": "cta",
+      "headline": "50 pages, one color, one calm evening",
+      "image": "mockups/mockup-1.jpg",
+      "points": [
+        "25 dotted guides + 25 finished pages",
+        "Square 8.25 x 8.25 in",
+        "PDF, PNG and JPG, instant download"
+      ],
+      "cta": "Link in bio"
+    }
+  ]
+}

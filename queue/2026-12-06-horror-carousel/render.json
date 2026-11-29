@@ -1,0 +1,43 @@
+{
+  "template": "carousel",
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "Dark coloring for adults",
+      "headline": "Tinsel overload? Go dark.",
+      "subline": "4 of the 200 pages in my Grimdark Horror book",
+      "image": "interior/03.png"
+    },
+    {
+      "kind": "page",
+      "caption": "1. The cottage the dead trees won't let go of",
+      "image": "interior/06.png"
+    },
+    {
+      "kind": "page",
+      "caption": "2. A skull guarding the creek",
+      "image": "interior/08.png"
+    },
+    {
+      "kind": "page",
+      "caption": "3. A crooked house rising out of the mist",
+      "image": "interior/01.png"
+    },
+    {
+      "kind": "page",
+      "caption": "4. A gothic castle with a skull at the gate",
+      "image": "interior/02.png"
+    },
+    {
+      "kind": "cta",
+      "headline": "200 pages for the darker side",
+      "image": "mockups/3.png",
+      "points": [
+        "Haunted houses, creatures, gothic scenes",
+        "PDF plus 300 DPI PNG",
+        "A4 and 8.5 x 11 in"
+      ],
+      "cta": "Link in bio"
+    }
+  ]
+}

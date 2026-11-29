@@ -1,0 +1,166 @@
+{
+  "template": "story-reel",
+  "backdrop": "mockups/Comfy-Girl-Coloring-Pages-2.jpeg",
+  "beats": [
+    {
+      "say": "30 comfy things for your teen to color.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/1 (4).png",
+        "from": [
+          0.5,
+          0.5,
+          1.5
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.8
+        ]
+      },
+      "emphasis": [
+        "30",
+        "comfy"
+      ]
+    },
+    {
+      "say": "And the cardigan goes first.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/1 (4).png",
+        "from": [
+          0.5,
+          0.5,
+          1.8
+        ],
+        "to": [
+          0.5,
+          0.45,
+          2.2
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "circle",
+          "x": 0.5,
+          "y": 0.5,
+          "r": 0.38,
+          "on": "cardigan"
+        }
+      ],
+      "emphasis": [
+        "cardigan"
+      ]
+    },
+    {
+      "say": "Another evening with the phone glued to their hand?",
+      "scene": {
+        "kind": "contrast",
+        "before": "Phone glued to their hand",
+        "after": "One cozy page instead"
+      },
+      "emphasis": [
+        "phone"
+      ]
+    },
+    {
+      "say": "Meet Comfy Girl, 30 bold and easy pages.",
+      "scene": {
+        "kind": "cover",
+        "image": "mockups/Comfy-Girl-Coloring-Pages-2.jpeg"
+      },
+      "stickers": [
+        {
+          "kind": "count",
+          "value": 30,
+          "label": "pages",
+          "on": "30"
+        }
+      ],
+      "emphasis": [
+        "Comfy"
+      ]
+    },
+    {
+      "say": "Headphones, scarves, slippers, and bows, drawn big and simple.",
+      "scene": {
+        "kind": "pages",
+        "images": [
+          "interior/1 (5).png",
+          "interior/1 (3).png",
+          "interior/1 (7).png"
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "chips",
+          "items": [
+            "Bold, simple lines",
+            "No tiny details"
+          ],
+          "on": "big"
+        }
+      ],
+      "emphasis": [
+        "simple"
+      ]
+    },
+    {
+      "say": "Let them pick the palette. Soft pink, lilac, or mint?",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/1 (8).png",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.4
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "chips",
+          "items": [
+            "Soft pink",
+            "Lilac",
+            "Mint"
+          ],
+          "on": "palette"
+        }
+      ],
+      "emphasis": [
+        "palette"
+      ]
+    },
+    {
+      "say": "Markers, pencils, crayons, even a tablet. It all works.",
+      "scene": {
+        "kind": "reveal",
+        "from": "interior/1 (5).png",
+        "to": "mockups/Comfy-Girl-Coloring-Pages-8.jpg"
+      },
+      "emphasis": [
+        "works"
+      ]
+    },
+    {
+      "say": "You can grab the printable version right from the link in my bio.",
+      "scene": {
+        "kind": "cta",
+        "image": "mockups/Comfy-Girl-Coloring-Pages-2.jpeg",
+        "title": "Comfy Girl Coloring Book",
+        "points": [
+          "30 bold & easy pages",
+          "Instant download"
+        ]
+      },
+      "emphasis": [
+        "bio"
+      ]
+    }
+  ]
+}
