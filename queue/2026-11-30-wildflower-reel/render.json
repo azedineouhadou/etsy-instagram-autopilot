@@ -1,0 +1,177 @@
+{
+  "template": "story-reel",
+  "backdrop": "interior/1 (7).jpg",
+  "cover": 0,
+  "beats": [
+    {
+      "say": "330 wildflowers, all for you.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/1 (7).jpg",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.55,
+          0.5,
+          1.5
+        ]
+      },
+      "emphasis": [
+        "330"
+      ]
+    },
+    {
+      "say": "And not one of them needs watering.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/1 (7).jpg",
+        "from": [
+          0.55,
+          0.5,
+          1.5
+        ],
+        "to": [
+          0.58,
+          0.55,
+          2.2
+        ]
+      },
+      "emphasis": [
+        "watering"
+      ]
+    },
+    {
+      "say": "Long day? Put the phone face down for a while.",
+      "scene": {
+        "kind": "contrast",
+        "before": "Another hour of reels",
+        "after": "One page of poppies"
+      },
+      "emphasis": [
+        "phone"
+      ]
+    },
+    {
+      "say": "Meet my Wildflower coloring book, 330 detailed botanical pages.",
+      "scene": {
+        "kind": "cover",
+        "image": "interior/1 (1).jpg"
+      },
+      "stickers": [
+        {
+          "kind": "count",
+          "value": 330,
+          "label": "pages",
+          "on": "330"
+        }
+      ],
+      "emphasis": [
+        "Wildflower"
+      ]
+    },
+    {
+      "say": "Poppies, daisies, roses, wild blooms, and leafy bouquets.",
+      "scene": {
+        "kind": "pages",
+        "images": [
+          "interior/1 (2).jpg",
+          "interior/1 (10).jpg",
+          "interior/1 (8).jpg"
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "chips",
+          "items": [
+            "Detailed botanical",
+            "8.5 x 11 in",
+            "300 DPI"
+          ],
+          "on": "roses"
+        }
+      ],
+      "emphasis": [
+        "Poppies"
+      ]
+    },
+    {
+      "say": "Pick your palette. Poppy orange, cornflower blue, buttercup yellow?",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/1 (3).jpg",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.5,
+          0.45,
+          1.5
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "chips",
+          "items": [
+            "Poppy orange",
+            "Cornflower blue",
+            "Buttercup yellow"
+          ],
+          "on": "palette"
+        }
+      ],
+      "emphasis": [
+        "palette"
+      ]
+    },
+    {
+      "say": "Print one wildflower tonight, and let the evening slow down.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/1 (9).jpg",
+        "from": [
+          0.5,
+          0.5,
+          1.1
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.4
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "checks",
+          "items": [
+            "Print one page",
+            "Pick your colors",
+            "Phone face down"
+          ]
+        }
+      ],
+      "emphasis": [
+        "slow"
+      ]
+    },
+    {
+      "say": "You can grab the printable version right from the link in my bio.",
+      "scene": {
+        "kind": "cta",
+        "image": "interior/1 (5).jpg",
+        "title": "Wildflower Coloring Pages",
+        "points": [
+          "330 botanical pages",
+          "Instant download"
+        ]
+      },
+      "emphasis": [
+        "bio"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "template": "spotlight",
+  "background": "sky",
+  "eyebrow": "Cozy Winter coloring book",
+  "headline": "Too cold for the park? Color the snow instead.",
+  "subline": "50 bold and easy winter pages for little hands",
+  "mockup": "mockups/mockup-2.jpg",
+  "badges": [
+    "50 bold & easy pages",
+    "10 printable covers",
+    "Instant download"
+  ],
+  "cta": "Link in bio"
+}
