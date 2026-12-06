@@ -1,0 +1,495 @@
+{
+  "scriptHash": "97a132dea823b80c",
+  "beats": [
+    74,
+    66,
+    102,
+    135,
+    75,
+    64,
+    111,
+    109
+  ],
+  "words": [
+    {
+      "beat": 0,
+      "text": "You",
+      "startMs": 400,
+      "endMs": 640
+    },
+    {
+      "beat": 0,
+      "text": "don't",
+      "startMs": 640,
+      "endMs": 840
+    },
+    {
+      "beat": 0,
+      "text": "have",
+      "startMs": 840,
+      "endMs": 960
+    },
+    {
+      "beat": 0,
+      "text": "to",
+      "startMs": 960,
+      "endMs": 1060
+    },
+    {
+      "beat": 0,
+      "text": "wait",
+      "startMs": 1060,
+      "endMs": 1260
+    },
+    {
+      "beat": 0,
+      "text": "until",
+      "startMs": 1260,
+      "endMs": 1480
+    },
+    {
+      "beat": 0,
+      "text": "March",
+      "startMs": 1480,
+      "endMs": 1760
+    },
+    {
+      "beat": 0,
+      "text": "for",
+      "startMs": 1760,
+      "endMs": 1960
+    },
+    {
+      "beat": 0,
+      "text": "a",
+      "startMs": 1960,
+      "endMs": 2080
+    },
+    {
+      "beat": 0,
+      "text": "garden.",
+      "startMs": 2080,
+      "endMs": 2400
+    },
+    {
+      "beat": 1,
+      "text": "December?",
+      "startMs": 2540,
+      "endMs": 2940
+    },
+    {
+      "beat": 1,
+      "text": "Grey",
+      "startMs": 3180,
+      "endMs": 3540
+    },
+    {
+      "beat": 1,
+      "text": "skies.",
+      "startMs": 3540,
+      "endMs": 3900
+    },
+    {
+      "beat": 1,
+      "text": "Bare",
+      "startMs": 4020,
+      "endMs": 4160
+    },
+    {
+      "beat": 1,
+      "text": "branches.",
+      "startMs": 4160,
+      "endMs": 4540
+    },
+    {
+      "beat": 2,
+      "text": "So",
+      "startMs": 4820,
+      "endMs": 4980
+    },
+    {
+      "beat": 2,
+      "text": "meet",
+      "startMs": 4980,
+      "endMs": 5180
+    },
+    {
+      "beat": 2,
+      "text": "my",
+      "startMs": 5180,
+      "endMs": 5340
+    },
+    {
+      "beat": 2,
+      "text": "spring",
+      "startMs": 5340,
+      "endMs": 5620
+    },
+    {
+      "beat": 2,
+      "text": "coloring",
+      "startMs": 5620,
+      "endMs": 5980
+    },
+    {
+      "beat": 2,
+      "text": "pages",
+      "startMs": 5980,
+      "endMs": 6360
+    },
+    {
+      "beat": 2,
+      "text": "for",
+      "startMs": 6360,
+      "endMs": 6600
+    },
+    {
+      "beat": 2,
+      "text": "adults.",
+      "startMs": 6600,
+      "endMs": 7000
+    },
+    {
+      "beat": 2,
+      "text": "200",
+      "startMs": 7160,
+      "endMs": 7400
+    },
+    {
+      "beat": 2,
+      "text": "of",
+      "startMs": 7400,
+      "endMs": 7760
+    },
+    {
+      "beat": 2,
+      "text": "them.",
+      "startMs": 7760,
+      "endMs": 7960
+    },
+    {
+      "beat": 3,
+      "text": "Benches",
+      "startMs": 8180,
+      "endMs": 8540
+    },
+    {
+      "beat": 3,
+      "text": "under",
+      "startMs": 8540,
+      "endMs": 8780
+    },
+    {
+      "beat": 3,
+      "text": "arches,",
+      "startMs": 8780,
+      "endMs": 9220
+    },
+    {
+      "beat": 3,
+      "text": "brick",
+      "startMs": 9340,
+      "endMs": 9500
+    },
+    {
+      "beat": 3,
+      "text": "walls,",
+      "startMs": 9500,
+      "endMs": 9820
+    },
+    {
+      "beat": 3,
+      "text": "tulips,",
+      "startMs": 9960,
+      "endMs": 10320
+    },
+    {
+      "beat": 3,
+      "text": "and",
+      "startMs": 10400,
+      "endMs": 10440
+    },
+    {
+      "beat": 3,
+      "text": "lavender,",
+      "startMs": 10440,
+      "endMs": 10840
+    },
+    {
+      "beat": 3,
+      "text": "all",
+      "startMs": 11100,
+      "endMs": 11240
+    },
+    {
+      "beat": 3,
+      "text": "in",
+      "startMs": 11240,
+      "endMs": 11420
+    },
+    {
+      "beat": 3,
+      "text": "crisp",
+      "startMs": 11420,
+      "endMs": 11660
+    },
+    {
+      "beat": 3,
+      "text": "black",
+      "startMs": 11660,
+      "endMs": 11960
+    },
+    {
+      "beat": 3,
+      "text": "lines.",
+      "startMs": 11960,
+      "endMs": 12440
+    },
+    {
+      "beat": 4,
+      "text": "Your",
+      "startMs": 12720,
+      "endMs": 12920
+    },
+    {
+      "beat": 4,
+      "text": "turn.",
+      "startMs": 12920,
+      "endMs": 13260
+    },
+    {
+      "beat": 4,
+      "text": "Start",
+      "startMs": 13500,
+      "endMs": 13660
+    },
+    {
+      "beat": 4,
+      "text": "with",
+      "startMs": 13660,
+      "endMs": 13840
+    },
+    {
+      "beat": 4,
+      "text": "one",
+      "startMs": 13840,
+      "endMs": 14060
+    },
+    {
+      "beat": 4,
+      "text": "tulip,",
+      "startMs": 14060,
+      "endMs": 14420
+    },
+    {
+      "beat": 4,
+      "text": "just",
+      "startMs": 14520,
+      "endMs": 14660
+    },
+    {
+      "beat": 4,
+      "text": "one.",
+      "startMs": 14660,
+      "endMs": 14960
+    },
+    {
+      "beat": 5,
+      "text": "Then",
+      "startMs": 15160,
+      "endMs": 15280
+    },
+    {
+      "beat": 5,
+      "text": "the",
+      "startMs": 15280,
+      "endMs": 15400
+    },
+    {
+      "beat": 5,
+      "text": "next",
+      "startMs": 15400,
+      "endMs": 15620
+    },
+    {
+      "beat": 5,
+      "text": "one.",
+      "startMs": 15620,
+      "endMs": 15900
+    },
+    {
+      "beat": 5,
+      "text": "And",
+      "startMs": 16020,
+      "endMs": 16160
+    },
+    {
+      "beat": 5,
+      "text": "suddenly,",
+      "startMs": 16160,
+      "endMs": 16520
+    },
+    {
+      "beat": 5,
+      "text": "it's",
+      "startMs": 16520,
+      "endMs": 16820
+    },
+    {
+      "beat": 5,
+      "text": "spring.",
+      "startMs": 16820,
+      "endMs": 17080
+    },
+    {
+      "beat": 6,
+      "text": "Print",
+      "startMs": 17300,
+      "endMs": 17600
+    },
+    {
+      "beat": 6,
+      "text": "at",
+      "startMs": 17600,
+      "endMs": 17760
+    },
+    {
+      "beat": 6,
+      "text": "8.5",
+      "startMs": 17760,
+      "endMs": 18540
+    },
+    {
+      "beat": 6,
+      "text": "by",
+      "startMs": 18540,
+      "endMs": 18760
+    },
+    {
+      "beat": 6,
+      "text": "11",
+      "startMs": 18760,
+      "endMs": 19120
+    },
+    {
+      "beat": 6,
+      "text": "inches,",
+      "startMs": 19120,
+      "endMs": 19420
+    },
+    {
+      "beat": 6,
+      "text": "or",
+      "startMs": 19420,
+      "endMs": 19660
+    },
+    {
+      "beat": 6,
+      "text": "color",
+      "startMs": 19660,
+      "endMs": 19940
+    },
+    {
+      "beat": 6,
+      "text": "in",
+      "startMs": 19940,
+      "endMs": 20100
+    },
+    {
+      "beat": 6,
+      "text": "a",
+      "startMs": 20100,
+      "endMs": 20180
+    },
+    {
+      "beat": 6,
+      "text": "tablet",
+      "startMs": 20180,
+      "endMs": 20500
+    },
+    {
+      "beat": 6,
+      "text": "app.",
+      "startMs": 20500,
+      "endMs": 20820
+    },
+    {
+      "beat": 7,
+      "text": "You",
+      "startMs": 20960,
+      "endMs": 21040
+    },
+    {
+      "beat": 7,
+      "text": "can",
+      "startMs": 21040,
+      "endMs": 21180
+    },
+    {
+      "beat": 7,
+      "text": "grab",
+      "startMs": 21180,
+      "endMs": 21400
+    },
+    {
+      "beat": 7,
+      "text": "the",
+      "startMs": 21400,
+      "endMs": 21540
+    },
+    {
+      "beat": 7,
+      "text": "printable",
+      "startMs": 21540,
+      "endMs": 21860
+    },
+    {
+      "beat": 7,
+      "text": "version",
+      "startMs": 21860,
+      "endMs": 22200
+    },
+    {
+      "beat": 7,
+      "text": "right",
+      "startMs": 22200,
+      "endMs": 22440
+    },
+    {
+      "beat": 7,
+      "text": "from",
+      "startMs": 22440,
+      "endMs": 22620
+    },
+    {
+      "beat": 7,
+      "text": "the",
+      "startMs": 22620,
+      "endMs": 22760
+    },
+    {
+      "beat": 7,
+      "text": "link",
+      "startMs": 22760,
+      "endMs": 22980
+    },
+    {
+      "beat": 7,
+      "text": "in",
+      "startMs": 22980,
+      "endMs": 23120
+    },
+    {
+      "beat": 7,
+      "text": "my",
+      "startMs": 23120,
+      "endMs": 23280
+    },
+    {
+      "beat": 7,
+      "text": "bio.",
+      "startMs": 23280,
+      "endMs": 23540
+    }
+  ]
+}

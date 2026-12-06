@@ -1,0 +1,43 @@
+{
+  "template": "carousel",
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "Calming Christmas coloring pages",
+      "headline": "A quiet hour in the loudest month of the year",
+      "subline": "70 quiet winter scenes for adults",
+      "image": "mockups/mockup-3.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "1. A window seat, falling snow and a warm mug",
+      "image": "interior/Untitled-70-07.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "2. Stockings up, candles lit, the fire going",
+      "image": "interior/Untitled-70-04.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "3. A tray of Christmas cookies",
+      "image": "interior/Untitled-70-09.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "4. A snowy path through the woods",
+      "image": "interior/Untitled-70-08.jpg"
+    },
+    {
+      "kind": "cta",
+      "headline": "70 calm pages for December evenings",
+      "image": "mockups/mockup-1.jpg",
+      "points": [
+        "70 pages + 21 printable covers",
+        "8.5 x 11 in at 300 DPI",
+        "PDF, PNG, JPG and EPS, instant download"
+      ],
+      "cta": "Link in bio"
+    }
+  ]
+}

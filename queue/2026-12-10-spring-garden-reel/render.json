@@ -1,0 +1,177 @@
+{
+  "template": "story-reel",
+  "backdrop": "interior/Untitled-1-02.png",
+  "beats": [
+    {
+      "say": "You don't have to wait until March for a garden.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/Untitled-1-05.png",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.45,
+          0.4,
+          1.6
+        ]
+      },
+      "emphasis": [
+        "March"
+      ]
+    },
+    {
+      "say": "December? Grey skies. Bare branches.",
+      "scene": {
+        "kind": "contrast",
+        "before": "Grey skies, bare branches",
+        "after": "A bench in full bloom"
+      },
+      "emphasis": [
+        "Grey"
+      ]
+    },
+    {
+      "say": "So meet my spring coloring pages for adults. 200 of them.",
+      "scene": {
+        "kind": "cover",
+        "image": "interior/Untitled-1-01.png"
+      },
+      "stickers": [
+        {
+          "kind": "count",
+          "value": 200,
+          "label": "pages",
+          "on": "200"
+        }
+      ],
+      "emphasis": [
+        "spring"
+      ]
+    },
+    {
+      "say": "Benches under arches, brick walls, tulips, and lavender, all in crisp black lines.",
+      "scene": {
+        "kind": "pages",
+        "images": [
+          "interior/Untitled-1-03.png",
+          "interior/Untitled-1-06.png",
+          "interior/Untitled-1-08.png"
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "chips",
+          "items": [
+            "8.5 x 11 in",
+            "PNG, JPEG, PDF"
+          ],
+          "on": "lavender"
+        }
+      ],
+      "emphasis": [
+        "lavender"
+      ]
+    },
+    {
+      "say": "Your turn. Start with one tulip, just one.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/Untitled-1-08.png",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.82,
+          0.82,
+          2.2
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "circle",
+          "x": 0.88,
+          "y": 0.85,
+          "r": 0.1,
+          "on": "tulip"
+        }
+      ],
+      "emphasis": [
+        "one"
+      ]
+    },
+    {
+      "say": "Then the next one. And suddenly, it's spring.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/Untitled-1-08.png",
+        "from": [
+          0.82,
+          0.82,
+          2.2
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "pill",
+          "text": "Spring, in December",
+          "on": "next"
+        }
+      ],
+      "emphasis": [
+        "spring"
+      ]
+    },
+    {
+      "say": "Print at 8.5 by 11 inches, or color in a tablet app.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/Untitled-1-04.png",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.5,
+          0.6,
+          1.4
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "stamp",
+          "text": "Print at home",
+          "on": "inches"
+        }
+      ],
+      "emphasis": [
+        "tablet"
+      ]
+    },
+    {
+      "say": "You can grab the printable version right from the link in my bio.",
+      "scene": {
+        "kind": "cta",
+        "image": "interior/Untitled-1-07.png",
+        "title": "Spring Floral Coloring Pages",
+        "points": [
+          "200 pages for adults",
+          "Instant download"
+        ]
+      },
+      "emphasis": [
+        "bio"
+      ]
+    }
+  ]
+}

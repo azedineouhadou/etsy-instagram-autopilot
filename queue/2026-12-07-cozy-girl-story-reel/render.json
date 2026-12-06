@@ -1,0 +1,193 @@
+{
+  "template": "story-reel",
+  "backdrop": "mockups/mockup-0.jpg",
+  "beats": [
+    {
+      "say": "You've got 18 nights until Christmas. Spend them like this.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/Coloring Pages (9).JPG",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.5,
+          0.4,
+          1.7
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "stamp",
+          "text": "18 nights to go",
+          "on": "Christmas"
+        }
+      ],
+      "emphasis": [
+        "18"
+      ]
+    },
+    {
+      "say": "No more tired eyes.",
+      "scene": {
+        "kind": "contrast",
+        "before": "Tired eyes, bright screen",
+        "after": "Cocoa, lights, one page"
+      },
+      "emphasis": [
+        "tired"
+      ]
+    },
+    {
+      "say": "Meet Cozy Girl Christmas, a book of 100 holiday scenes for grown-ups to color.",
+      "scene": {
+        "kind": "cover",
+        "image": "mockups/mockup-0.jpg"
+      },
+      "emphasis": [
+        "Cozy"
+      ]
+    },
+    {
+      "say": "Warm sweaters, cocoa mugs, twinkling lights, all on square pages.",
+      "scene": {
+        "kind": "pages",
+        "images": [
+          "interior/Coloring Pages (4).JPG",
+          "interior/Coloring Pages (3).JPG",
+          "interior/Coloring Pages (6).JPG"
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "chips",
+          "items": [
+            "8.5 x 8.5 in square",
+            "300 DPI"
+          ],
+          "on": "pages"
+        }
+      ],
+      "emphasis": [
+        "cocoa"
+      ]
+    },
+    {
+      "say": "Tonight's page? The blanket by the fire?",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/Coloring Pages (10).JPG",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.4
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "circle",
+          "x": 0.5,
+          "y": 0.5,
+          "r": 0.28,
+          "on": "blanket"
+        }
+      ],
+      "emphasis": [
+        "page"
+      ]
+    },
+    {
+      "say": "Or the book by the lantern?",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/Coloring Pages (2).JPG",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.7,
+          0.65,
+          1.6
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "circle",
+          "x": 0.79,
+          "y": 0.73,
+          "r": 0.13,
+          "on": "lantern"
+        }
+      ],
+      "emphasis": [
+        "lantern"
+      ]
+    },
+    {
+      "say": "Then watch it glow.",
+      "scene": {
+        "kind": "reveal",
+        "from": "interior/Coloring Pages (2).JPG",
+        "to": "mockups/mockup-2.jpg"
+      },
+      "emphasis": [
+        "glow"
+      ]
+    },
+    {
+      "say": "Crayons, markers, colored pencils, or a tablet, whatever's closest.",
+      "scene": {
+        "kind": "zoom",
+        "image": "mockups/mockup-1.jpg",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.3
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "checks",
+          "items": [
+            "Crayons",
+            "Markers",
+            "Pencils",
+            "Tablet"
+          ]
+        }
+      ],
+      "emphasis": [
+        "closest"
+      ]
+    },
+    {
+      "say": "You can grab the printable version right from the link in my bio.",
+      "scene": {
+        "kind": "cta",
+        "image": "mockups/mockup-0.jpg",
+        "title": "Cozy Girl Christmas Coloring Book",
+        "points": [
+          "100 pages for adults",
+          "Instant download"
+        ]
+      },
+      "emphasis": [
+        "bio"
+      ]
+    }
+  ]
+}
