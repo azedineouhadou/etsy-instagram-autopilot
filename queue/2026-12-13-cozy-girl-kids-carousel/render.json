@@ -1,0 +1,43 @@
+{
+  "template": "carousel",
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "Bold & easy Christmas pages",
+      "headline": "Which one gets colored first?",
+      "subline": "Swipe, then let them pick 1, 2, 3 or 4",
+      "image": "interior/image-8.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "1. A penguin in a snowflake scarf",
+      "image": "interior/image-3.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "2. A plate of Christmas cookies",
+      "image": "interior/image-2.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "3. A basket of cocoa, candy canes and gingerbread",
+      "image": "interior/image-7.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "4. A holly teapot and a cupcake",
+      "image": "interior/image-9.jpg"
+    },
+    {
+      "kind": "cta",
+      "headline": "Big shapes, thick lines, 50 pages",
+      "image": "interior/image-5.jpg",
+      "points": [
+        "Made for kids 10 and up",
+        "5 printable book covers",
+        "8.5 x 8.5 in, PDF, JPG and PNG"
+      ],
+      "cta": "Link in bio"
+    }
+  ]
+}

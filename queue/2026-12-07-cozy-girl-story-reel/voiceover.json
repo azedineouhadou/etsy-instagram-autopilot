@@ -1,0 +1,478 @@
+{
+  "scriptHash": "1ce092f8fa41156c",
+  "beats": [
+    110,
+    37,
+    129,
+    106,
+    61,
+    39,
+    40,
+    110,
+    118
+  ],
+  "words": [
+    {
+      "beat": 0,
+      "text": "You've",
+      "startMs": 400,
+      "endMs": 840
+    },
+    {
+      "beat": 0,
+      "text": "got",
+      "startMs": 840,
+      "endMs": 1000
+    },
+    {
+      "beat": 0,
+      "text": "18",
+      "startMs": 1000,
+      "endMs": 1320
+    },
+    {
+      "beat": 0,
+      "text": "nights",
+      "startMs": 1320,
+      "endMs": 1660
+    },
+    {
+      "beat": 0,
+      "text": "until",
+      "startMs": 1660,
+      "endMs": 1920
+    },
+    {
+      "beat": 0,
+      "text": "Christmas.",
+      "startMs": 1920,
+      "endMs": 2360
+    },
+    {
+      "beat": 0,
+      "text": "Spend",
+      "startMs": 2580,
+      "endMs": 3020
+    },
+    {
+      "beat": 0,
+      "text": "them",
+      "startMs": 3020,
+      "endMs": 3160
+    },
+    {
+      "beat": 0,
+      "text": "like",
+      "startMs": 3160,
+      "endMs": 3360
+    },
+    {
+      "beat": 0,
+      "text": "this.",
+      "startMs": 3360,
+      "endMs": 3620
+    },
+    {
+      "beat": 1,
+      "text": "No",
+      "startMs": 3740,
+      "endMs": 3860
+    },
+    {
+      "beat": 1,
+      "text": "more",
+      "startMs": 3860,
+      "endMs": 4100
+    },
+    {
+      "beat": 1,
+      "text": "tired",
+      "startMs": 4100,
+      "endMs": 4400
+    },
+    {
+      "beat": 1,
+      "text": "eyes.",
+      "startMs": 4400,
+      "endMs": 4820
+    },
+    {
+      "beat": 2,
+      "text": "Meet",
+      "startMs": 5000,
+      "endMs": 5340
+    },
+    {
+      "beat": 2,
+      "text": "Cozy",
+      "startMs": 5340,
+      "endMs": 5680
+    },
+    {
+      "beat": 2,
+      "text": "Girl",
+      "startMs": 5680,
+      "endMs": 5960
+    },
+    {
+      "beat": 2,
+      "text": "Christmas,",
+      "startMs": 5960,
+      "endMs": 6360
+    },
+    {
+      "beat": 2,
+      "text": "a",
+      "startMs": 6500,
+      "endMs": 6700
+    },
+    {
+      "beat": 2,
+      "text": "book",
+      "startMs": 6700,
+      "endMs": 6880
+    },
+    {
+      "beat": 2,
+      "text": "of",
+      "startMs": 6880,
+      "endMs": 7000
+    },
+    {
+      "beat": 2,
+      "text": "100",
+      "startMs": 7000,
+      "endMs": 7380
+    },
+    {
+      "beat": 2,
+      "text": "holiday",
+      "startMs": 7380,
+      "endMs": 7800
+    },
+    {
+      "beat": 2,
+      "text": "scenes",
+      "startMs": 7800,
+      "endMs": 8100
+    },
+    {
+      "beat": 2,
+      "text": "for",
+      "startMs": 8100,
+      "endMs": 8280
+    },
+    {
+      "beat": 2,
+      "text": "grown-ups",
+      "startMs": 8280,
+      "endMs": 8640
+    },
+    {
+      "beat": 2,
+      "text": "to",
+      "startMs": 8640,
+      "endMs": 8800
+    },
+    {
+      "beat": 2,
+      "text": "color.",
+      "startMs": 8800,
+      "endMs": 9100
+    },
+    {
+      "beat": 3,
+      "text": "Warm",
+      "startMs": 9320,
+      "endMs": 9700
+    },
+    {
+      "beat": 3,
+      "text": "sweaters,",
+      "startMs": 9700,
+      "endMs": 10160
+    },
+    {
+      "beat": 3,
+      "text": "cocoa",
+      "startMs": 10280,
+      "endMs": 10500
+    },
+    {
+      "beat": 3,
+      "text": "mugs,",
+      "startMs": 10500,
+      "endMs": 10820
+    },
+    {
+      "beat": 3,
+      "text": "twinkling",
+      "startMs": 10960,
+      "endMs": 11240
+    },
+    {
+      "beat": 3,
+      "text": "lights,",
+      "startMs": 11240,
+      "endMs": 11540
+    },
+    {
+      "beat": 3,
+      "text": "all",
+      "startMs": 11620,
+      "endMs": 11720
+    },
+    {
+      "beat": 3,
+      "text": "on",
+      "startMs": 11720,
+      "endMs": 11860
+    },
+    {
+      "beat": 3,
+      "text": "square",
+      "startMs": 11860,
+      "endMs": 12100
+    },
+    {
+      "beat": 3,
+      "text": "pages.",
+      "startMs": 12100,
+      "endMs": 12560
+    },
+    {
+      "beat": 4,
+      "text": "Tonight's",
+      "startMs": 12900,
+      "endMs": 13240
+    },
+    {
+      "beat": 4,
+      "text": "page?",
+      "startMs": 13240,
+      "endMs": 13560
+    },
+    {
+      "beat": 4,
+      "text": "The",
+      "startMs": 13680,
+      "endMs": 13760
+    },
+    {
+      "beat": 4,
+      "text": "blanket",
+      "startMs": 13760,
+      "endMs": 14060
+    },
+    {
+      "beat": 4,
+      "text": "by",
+      "startMs": 14060,
+      "endMs": 14300
+    },
+    {
+      "beat": 4,
+      "text": "the",
+      "startMs": 14300,
+      "endMs": 14440
+    },
+    {
+      "beat": 4,
+      "text": "fire?",
+      "startMs": 14440,
+      "endMs": 14760
+    },
+    {
+      "beat": 5,
+      "text": "Or",
+      "startMs": 14760,
+      "endMs": 14960
+    },
+    {
+      "beat": 5,
+      "text": "the",
+      "startMs": 14960,
+      "endMs": 15100
+    },
+    {
+      "beat": 5,
+      "text": "book",
+      "startMs": 15100,
+      "endMs": 15280
+    },
+    {
+      "beat": 5,
+      "text": "by",
+      "startMs": 15280,
+      "endMs": 15460
+    },
+    {
+      "beat": 5,
+      "text": "the",
+      "startMs": 15460,
+      "endMs": 15600
+    },
+    {
+      "beat": 5,
+      "text": "lantern?",
+      "startMs": 15600,
+      "endMs": 16000
+    },
+    {
+      "beat": 6,
+      "text": "Then",
+      "startMs": 16160,
+      "endMs": 16500
+    },
+    {
+      "beat": 6,
+      "text": "watch",
+      "startMs": 16500,
+      "endMs": 16740
+    },
+    {
+      "beat": 6,
+      "text": "it",
+      "startMs": 16740,
+      "endMs": 16860
+    },
+    {
+      "beat": 6,
+      "text": "glow.",
+      "startMs": 16860,
+      "endMs": 17140
+    },
+    {
+      "beat": 7,
+      "text": "Crayons,",
+      "startMs": 17640,
+      "endMs": 18120
+    },
+    {
+      "beat": 7,
+      "text": "markers,",
+      "startMs": 18260,
+      "endMs": 18560
+    },
+    {
+      "beat": 7,
+      "text": "colored",
+      "startMs": 18760,
+      "endMs": 19000
+    },
+    {
+      "beat": 7,
+      "text": "pencils,",
+      "startMs": 19000,
+      "endMs": 19380
+    },
+    {
+      "beat": 7,
+      "text": "or",
+      "startMs": 19580,
+      "endMs": 19640
+    },
+    {
+      "beat": 7,
+      "text": "a",
+      "startMs": 19640,
+      "endMs": 19780
+    },
+    {
+      "beat": 7,
+      "text": "tablet,",
+      "startMs": 19780,
+      "endMs": 20080
+    },
+    {
+      "beat": 7,
+      "text": "whatever's",
+      "startMs": 20220,
+      "endMs": 20540
+    },
+    {
+      "beat": 7,
+      "text": "closest.",
+      "startMs": 20540,
+      "endMs": 20940
+    },
+    {
+      "beat": 8,
+      "text": "You",
+      "startMs": 21200,
+      "endMs": 21500
+    },
+    {
+      "beat": 8,
+      "text": "can",
+      "startMs": 21500,
+      "endMs": 21640
+    },
+    {
+      "beat": 8,
+      "text": "grab",
+      "startMs": 21640,
+      "endMs": 21880
+    },
+    {
+      "beat": 8,
+      "text": "the",
+      "startMs": 21880,
+      "endMs": 22040
+    },
+    {
+      "beat": 8,
+      "text": "printable",
+      "startMs": 22040,
+      "endMs": 22400
+    },
+    {
+      "beat": 8,
+      "text": "version",
+      "startMs": 22400,
+      "endMs": 22720
+    },
+    {
+      "beat": 8,
+      "text": "right",
+      "startMs": 22720,
+      "endMs": 22980
+    },
+    {
+      "beat": 8,
+      "text": "from",
+      "startMs": 22980,
+      "endMs": 23180
+    },
+    {
+      "beat": 8,
+      "text": "the",
+      "startMs": 23180,
+      "endMs": 23280
+    },
+    {
+      "beat": 8,
+      "text": "link",
+      "startMs": 23280,
+      "endMs": 23460
+    },
+    {
+      "beat": 8,
+      "text": "in",
+      "startMs": 23460,
+      "endMs": 23560
+    },
+    {
+      "beat": 8,
+      "text": "my",
+      "startMs": 23560,
+      "endMs": 23700
+    },
+    {
+      "beat": 8,
+      "text": "bio.",
+      "startMs": 23700,
+      "endMs": 24000
+    }
+  ]
+}
