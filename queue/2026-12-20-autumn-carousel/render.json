@@ -1,0 +1,43 @@
+{
+  "template": "carousel",
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "Autumn coloring book",
+      "headline": "Not ready to let fall go?",
+      "subline": "65 cozy autumn scenes, plus color-by-number pages to learn on",
+      "image": "mockups/3.png"
+    },
+    {
+      "kind": "page",
+      "caption": "1. A rocking chair on a leafy porch",
+      "image": "interior/file-08.png"
+    },
+    {
+      "kind": "page",
+      "caption": "2. Rain boots full of flowers",
+      "image": "interior/file-07.png"
+    },
+    {
+      "kind": "page",
+      "caption": "3. An old lantern in the pumpkin patch",
+      "image": "interior/file-09.png"
+    },
+    {
+      "kind": "page",
+      "caption": "4. A stepping-stone path through the woods",
+      "image": "interior/file-03.png"
+    },
+    {
+      "kind": "cta",
+      "headline": "80 pages of cozy autumn",
+      "image": "mockups/2.png",
+      "points": [
+        "65 autumn line-art scenes",
+        "Color-by-number pages to learn on first",
+        "8.5 x 11 in, PDF + PNG, instant download"
+      ],
+      "cta": "Link in bio"
+    }
+  ]
+}
