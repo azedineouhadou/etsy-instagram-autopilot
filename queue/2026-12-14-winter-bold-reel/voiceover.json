@@ -1,0 +1,489 @@
+{
+  "scriptHash": "b6d1ded581c3c23a",
+  "beats": [
+    88,
+    70,
+    91,
+    105,
+    97,
+    87,
+    124,
+    110
+  ],
+  "words": [
+    {
+      "beat": 0,
+      "text": "Never",
+      "startMs": 400,
+      "endMs": 660
+    },
+    {
+      "beat": 0,
+      "text": "colored",
+      "startMs": 660,
+      "endMs": 1040
+    },
+    {
+      "beat": 0,
+      "text": "before?",
+      "startMs": 1040,
+      "endMs": 1400
+    },
+    {
+      "beat": 0,
+      "text": "Start",
+      "startMs": 1700,
+      "endMs": 1820
+    },
+    {
+      "beat": 0,
+      "text": "with",
+      "startMs": 1820,
+      "endMs": 2020
+    },
+    {
+      "beat": 0,
+      "text": "these",
+      "startMs": 2020,
+      "endMs": 2240
+    },
+    {
+      "beat": 0,
+      "text": "thick",
+      "startMs": 2240,
+      "endMs": 2520
+    },
+    {
+      "beat": 0,
+      "text": "lines.",
+      "startMs": 2520,
+      "endMs": 2860
+    },
+    {
+      "beat": 1,
+      "text": "Scrolling",
+      "startMs": 3020,
+      "endMs": 3240
+    },
+    {
+      "beat": 1,
+      "text": "before",
+      "startMs": 3240,
+      "endMs": 3560
+    },
+    {
+      "beat": 1,
+      "text": "bed",
+      "startMs": 3560,
+      "endMs": 3800
+    },
+    {
+      "beat": 1,
+      "text": "again?",
+      "startMs": 3800,
+      "endMs": 4100
+    },
+    {
+      "beat": 1,
+      "text": "Not",
+      "startMs": 4400,
+      "endMs": 4840
+    },
+    {
+      "beat": 1,
+      "text": "tonight.",
+      "startMs": 4840,
+      "endMs": 5180
+    },
+    {
+      "beat": 2,
+      "text": "Meet",
+      "startMs": 5380,
+      "endMs": 5520
+    },
+    {
+      "beat": 2,
+      "text": "my",
+      "startMs": 5520,
+      "endMs": 5700
+    },
+    {
+      "beat": 2,
+      "text": "bold",
+      "startMs": 5700,
+      "endMs": 6060
+    },
+    {
+      "beat": 2,
+      "text": "and",
+      "startMs": 6060,
+      "endMs": 6240
+    },
+    {
+      "beat": 2,
+      "text": "easy",
+      "startMs": 6240,
+      "endMs": 6500
+    },
+    {
+      "beat": 2,
+      "text": "winter",
+      "startMs": 6500,
+      "endMs": 6780
+    },
+    {
+      "beat": 2,
+      "text": "coloring",
+      "startMs": 6780,
+      "endMs": 7160
+    },
+    {
+      "beat": 2,
+      "text": "pages.",
+      "startMs": 7160,
+      "endMs": 7460
+    },
+    {
+      "beat": 2,
+      "text": "50",
+      "startMs": 7600,
+      "endMs": 7800
+    },
+    {
+      "beat": 2,
+      "text": "of",
+      "startMs": 7800,
+      "endMs": 8000
+    },
+    {
+      "beat": 2,
+      "text": "them.",
+      "startMs": 8000,
+      "endMs": 8180
+    },
+    {
+      "beat": 3,
+      "text": "Snowy",
+      "startMs": 8440,
+      "endMs": 8720
+    },
+    {
+      "beat": 3,
+      "text": "birdhouses,",
+      "startMs": 8720,
+      "endMs": 9200
+    },
+    {
+      "beat": 3,
+      "text": "warm",
+      "startMs": 9360,
+      "endMs": 9580
+    },
+    {
+      "beat": 3,
+      "text": "mugs,",
+      "startMs": 9580,
+      "endMs": 9880
+    },
+    {
+      "beat": 3,
+      "text": "fuzzy",
+      "startMs": 9960,
+      "endMs": 10220
+    },
+    {
+      "beat": 3,
+      "text": "slippers,",
+      "startMs": 10220,
+      "endMs": 10560
+    },
+    {
+      "beat": 3,
+      "text": "and",
+      "startMs": 10720,
+      "endMs": 10780
+    },
+    {
+      "beat": 3,
+      "text": "a",
+      "startMs": 10780,
+      "endMs": 10860
+    },
+    {
+      "beat": 3,
+      "text": "basket",
+      "startMs": 10860,
+      "endMs": 11180
+    },
+    {
+      "beat": 3,
+      "text": "of",
+      "startMs": 11180,
+      "endMs": 11360
+    },
+    {
+      "beat": 3,
+      "text": "firewood.",
+      "startMs": 11360,
+      "endMs": 11760
+    },
+    {
+      "beat": 4,
+      "text": "Your",
+      "startMs": 11840,
+      "endMs": 11940
+    },
+    {
+      "beat": 4,
+      "text": "turn.",
+      "startMs": 11940,
+      "endMs": 12200
+    },
+    {
+      "beat": 4,
+      "text": "Pick",
+      "startMs": 12320,
+      "endMs": 12440
+    },
+    {
+      "beat": 4,
+      "text": "3",
+      "startMs": 12440,
+      "endMs": 12640
+    },
+    {
+      "beat": 4,
+      "text": "colors.",
+      "startMs": 12640,
+      "endMs": 13060
+    },
+    {
+      "beat": 4,
+      "text": "Cranberry,",
+      "startMs": 13460,
+      "endMs": 13900
+    },
+    {
+      "beat": 4,
+      "text": "cream,",
+      "startMs": 13900,
+      "endMs": 14220
+    },
+    {
+      "beat": 4,
+      "text": "and",
+      "startMs": 14220,
+      "endMs": 14380
+    },
+    {
+      "beat": 4,
+      "text": "pine",
+      "startMs": 14380,
+      "endMs": 14660
+    },
+    {
+      "beat": 4,
+      "text": "green.",
+      "startMs": 14660,
+      "endMs": 14940
+    },
+    {
+      "beat": 5,
+      "text": "Start",
+      "startMs": 15120,
+      "endMs": 15240
+    },
+    {
+      "beat": 5,
+      "text": "with",
+      "startMs": 15240,
+      "endMs": 15420
+    },
+    {
+      "beat": 5,
+      "text": "the",
+      "startMs": 15420,
+      "endMs": 15560
+    },
+    {
+      "beat": 5,
+      "text": "slippers.",
+      "startMs": 15560,
+      "endMs": 15900
+    },
+    {
+      "beat": 5,
+      "text": "Big,",
+      "startMs": 16140,
+      "endMs": 16320
+    },
+    {
+      "beat": 5,
+      "text": "simple",
+      "startMs": 16440,
+      "endMs": 16800
+    },
+    {
+      "beat": 5,
+      "text": "shapes,",
+      "startMs": 16800,
+      "endMs": 17120
+    },
+    {
+      "beat": 5,
+      "text": "nothing",
+      "startMs": 17260,
+      "endMs": 17440
+    },
+    {
+      "beat": 5,
+      "text": "fiddly.",
+      "startMs": 17440,
+      "endMs": 17860
+    },
+    {
+      "beat": 6,
+      "text": "Square",
+      "startMs": 18020,
+      "endMs": 18240
+    },
+    {
+      "beat": 6,
+      "text": "pages,",
+      "startMs": 18240,
+      "endMs": 18620
+    },
+    {
+      "beat": 6,
+      "text": "in",
+      "startMs": 18620,
+      "endMs": 18800
+    },
+    {
+      "beat": 6,
+      "text": "PDF,",
+      "startMs": 18800,
+      "endMs": 19080
+    },
+    {
+      "beat": 6,
+      "text": "PNG,",
+      "startMs": 19340,
+      "endMs": 19620
+    },
+    {
+      "beat": 6,
+      "text": "or",
+      "startMs": 19820,
+      "endMs": 19900
+    },
+    {
+      "beat": 6,
+      "text": "JPG.",
+      "startMs": 19900,
+      "endMs": 20580
+    },
+    {
+      "beat": 6,
+      "text": "And",
+      "startMs": 20740,
+      "endMs": 21180
+    },
+    {
+      "beat": 6,
+      "text": "your",
+      "startMs": 21180,
+      "endMs": 21300
+    },
+    {
+      "beat": 6,
+      "text": "evening's",
+      "startMs": 21300,
+      "endMs": 21760
+    },
+    {
+      "beat": 6,
+      "text": "sorted.",
+      "startMs": 21760,
+      "endMs": 21980
+    },
+    {
+      "beat": 7,
+      "text": "You",
+      "startMs": 22120,
+      "endMs": 22220
+    },
+    {
+      "beat": 7,
+      "text": "can",
+      "startMs": 22220,
+      "endMs": 22360
+    },
+    {
+      "beat": 7,
+      "text": "grab",
+      "startMs": 22360,
+      "endMs": 22580
+    },
+    {
+      "beat": 7,
+      "text": "the",
+      "startMs": 22580,
+      "endMs": 22720
+    },
+    {
+      "beat": 7,
+      "text": "printable",
+      "startMs": 22720,
+      "endMs": 23080
+    },
+    {
+      "beat": 7,
+      "text": "version",
+      "startMs": 23080,
+      "endMs": 23380
+    },
+    {
+      "beat": 7,
+      "text": "right",
+      "startMs": 23380,
+      "endMs": 23620
+    },
+    {
+      "beat": 7,
+      "text": "from",
+      "startMs": 23620,
+      "endMs": 23820
+    },
+    {
+      "beat": 7,
+      "text": "the",
+      "startMs": 23820,
+      "endMs": 23960
+    },
+    {
+      "beat": 7,
+      "text": "link",
+      "startMs": 23960,
+      "endMs": 24160
+    },
+    {
+      "beat": 7,
+      "text": "in",
+      "startMs": 24160,
+      "endMs": 24280
+    },
+    {
+      "beat": 7,
+      "text": "my",
+      "startMs": 24280,
+      "endMs": 24460
+    },
+    {
+      "beat": 7,
+      "text": "bio.",
+      "startMs": 24460,
+      "endMs": 24740
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "template": "carousel",
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "Monochrome Botanicals",
+      "headline": "Pick one color. Fill every petal.",
+      "subline": "40 one-color botanical pages for adults",
+      "image": "mockups/mockup-02.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "1. Spotted toadstools tucked under ferns",
+      "image": "interior/page-01.png"
+    },
+    {
+      "kind": "page",
+      "caption": "2. Peonies in a patterned vase",
+      "image": "interior/page-02.png"
+    },
+    {
+      "kind": "page",
+      "caption": "3. Night blooms, moths and a crescent moon",
+      "image": "interior/page-09.png"
+    },
+    {
+      "kind": "page",
+      "caption": "4. A greenhouse full of hanging baskets",
+      "image": "interior/page-10.png"
+    },
+    {
+      "kind": "cta",
+      "headline": "40 pages, and one marker is enough",
+      "image": "mockups/mockup-01.jpg",
+      "points": [
+        "Solid black backgrounds, clean white shapes",
+        "8.5 x 11 in at 300 DPI, PDF + PNG",
+        "3 printable covers, instant download"
+      ],
+      "cta": "Link in bio"
+    }
+  ]
+}

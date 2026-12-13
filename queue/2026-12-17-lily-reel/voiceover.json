@@ -1,0 +1,471 @@
+{
+  "scriptHash": "81c15a1c9e1928b0",
+  "beats": [
+    87,
+    70,
+    74,
+    101,
+    98,
+    69,
+    91,
+    110
+  ],
+  "words": [
+    {
+      "beat": 0,
+      "text": "Never",
+      "startMs": 400,
+      "endMs": 660
+    },
+    {
+      "beat": 0,
+      "text": "water",
+      "startMs": 660,
+      "endMs": 940
+    },
+    {
+      "beat": 0,
+      "text": "this",
+      "startMs": 940,
+      "endMs": 1200
+    },
+    {
+      "beat": 0,
+      "text": "lily.",
+      "startMs": 1200,
+      "endMs": 1500
+    },
+    {
+      "beat": 0,
+      "text": "It'll",
+      "startMs": 1600,
+      "endMs": 1760
+    },
+    {
+      "beat": 0,
+      "text": "still",
+      "startMs": 1760,
+      "endMs": 1980
+    },
+    {
+      "beat": 0,
+      "text": "bloom",
+      "startMs": 1980,
+      "endMs": 2220
+    },
+    {
+      "beat": 0,
+      "text": "in",
+      "startMs": 2220,
+      "endMs": 2360
+    },
+    {
+      "beat": 0,
+      "text": "December.",
+      "startMs": 2360,
+      "endMs": 2740
+    },
+    {
+      "beat": 1,
+      "text": "Scrolling",
+      "startMs": 3080,
+      "endMs": 3300
+    },
+    {
+      "beat": 1,
+      "text": "till",
+      "startMs": 3300,
+      "endMs": 3440
+    },
+    {
+      "beat": 1,
+      "text": "midnight",
+      "startMs": 3440,
+      "endMs": 3680
+    },
+    {
+      "beat": 1,
+      "text": "again?",
+      "startMs": 3680,
+      "endMs": 3960
+    },
+    {
+      "beat": 1,
+      "text": "Swap",
+      "startMs": 4080,
+      "endMs": 4400
+    },
+    {
+      "beat": 1,
+      "text": "it",
+      "startMs": 4400,
+      "endMs": 4500
+    },
+    {
+      "beat": 1,
+      "text": "for",
+      "startMs": 4500,
+      "endMs": 4640
+    },
+    {
+      "beat": 1,
+      "text": "petals.",
+      "startMs": 4640,
+      "endMs": 4940
+    },
+    {
+      "beat": 2,
+      "text": "Meet",
+      "startMs": 5500,
+      "endMs": 5640
+    },
+    {
+      "beat": 2,
+      "text": "my",
+      "startMs": 5640,
+      "endMs": 5820
+    },
+    {
+      "beat": 2,
+      "text": "lily",
+      "startMs": 5820,
+      "endMs": 6120
+    },
+    {
+      "beat": 2,
+      "text": "coloring",
+      "startMs": 6120,
+      "endMs": 6420
+    },
+    {
+      "beat": 2,
+      "text": "book.",
+      "startMs": 6420,
+      "endMs": 6720
+    },
+    {
+      "beat": 2,
+      "text": "50",
+      "startMs": 6840,
+      "endMs": 7040
+    },
+    {
+      "beat": 2,
+      "text": "pages.",
+      "startMs": 7040,
+      "endMs": 7460
+    },
+    {
+      "beat": 3,
+      "text": "Elegant",
+      "startMs": 7920,
+      "endMs": 8320
+    },
+    {
+      "beat": 3,
+      "text": "blooms,",
+      "startMs": 8320,
+      "endMs": 8720
+    },
+    {
+      "beat": 3,
+      "text": "big",
+      "startMs": 8900,
+      "endMs": 9120
+    },
+    {
+      "beat": 3,
+      "text": "bouquets,",
+      "startMs": 9120,
+      "endMs": 9680
+    },
+    {
+      "beat": 3,
+      "text": "fine",
+      "startMs": 9820,
+      "endMs": 10020
+    },
+    {
+      "beat": 3,
+      "text": "stippling",
+      "startMs": 10020,
+      "endMs": 10420
+    },
+    {
+      "beat": 3,
+      "text": "on",
+      "startMs": 10420,
+      "endMs": 10560
+    },
+    {
+      "beat": 3,
+      "text": "the",
+      "startMs": 10560,
+      "endMs": 10660
+    },
+    {
+      "beat": 3,
+      "text": "petals.",
+      "startMs": 10660,
+      "endMs": 10940
+    },
+    {
+      "beat": 4,
+      "text": "Your",
+      "startMs": 11200,
+      "endMs": 11320
+    },
+    {
+      "beat": 4,
+      "text": "turn.",
+      "startMs": 11320,
+      "endMs": 11640
+    },
+    {
+      "beat": 4,
+      "text": "Pencils,",
+      "startMs": 12060,
+      "endMs": 12460
+    },
+    {
+      "beat": 4,
+      "text": "markers,",
+      "startMs": 12520,
+      "endMs": 12820
+    },
+    {
+      "beat": 4,
+      "text": "gel",
+      "startMs": 13000,
+      "endMs": 13180
+    },
+    {
+      "beat": 4,
+      "text": "pens,",
+      "startMs": 13180,
+      "endMs": 13500
+    },
+    {
+      "beat": 4,
+      "text": "or",
+      "startMs": 13700,
+      "endMs": 13760
+    },
+    {
+      "beat": 4,
+      "text": "a",
+      "startMs": 13760,
+      "endMs": 13920
+    },
+    {
+      "beat": 4,
+      "text": "tablet?",
+      "startMs": 13920,
+      "endMs": 14240
+    },
+    {
+      "beat": 5,
+      "text": "Pick",
+      "startMs": 14400,
+      "endMs": 14520
+    },
+    {
+      "beat": 5,
+      "text": "one.",
+      "startMs": 14520,
+      "endMs": 14800
+    },
+    {
+      "beat": 5,
+      "text": "Then",
+      "startMs": 14920,
+      "endMs": 15120
+    },
+    {
+      "beat": 5,
+      "text": "watch",
+      "startMs": 15120,
+      "endMs": 15400
+    },
+    {
+      "beat": 5,
+      "text": "it",
+      "startMs": 15400,
+      "endMs": 15540
+    },
+    {
+      "beat": 5,
+      "text": "bloom,",
+      "startMs": 15540,
+      "endMs": 15840
+    },
+    {
+      "beat": 5,
+      "text": "petal",
+      "startMs": 16020,
+      "endMs": 16180
+    },
+    {
+      "beat": 5,
+      "text": "by",
+      "startMs": 16180,
+      "endMs": 16320
+    },
+    {
+      "beat": 5,
+      "text": "petal.",
+      "startMs": 16320,
+      "endMs": 16600
+    },
+    {
+      "beat": 6,
+      "text": "Print",
+      "startMs": 16680,
+      "endMs": 16840
+    },
+    {
+      "beat": 6,
+      "text": "it",
+      "startMs": 16840,
+      "endMs": 16980
+    },
+    {
+      "beat": 6,
+      "text": "at",
+      "startMs": 16980,
+      "endMs": 17100
+    },
+    {
+      "beat": 6,
+      "text": "8.5",
+      "startMs": 17100,
+      "endMs": 17780
+    },
+    {
+      "beat": 6,
+      "text": "by",
+      "startMs": 17780,
+      "endMs": 17980
+    },
+    {
+      "beat": 6,
+      "text": "11",
+      "startMs": 17980,
+      "endMs": 18320
+    },
+    {
+      "beat": 6,
+      "text": "inches,",
+      "startMs": 18320,
+      "endMs": 18640
+    },
+    {
+      "beat": 6,
+      "text": "as",
+      "startMs": 18820,
+      "endMs": 18920
+    },
+    {
+      "beat": 6,
+      "text": "often",
+      "startMs": 18920,
+      "endMs": 19140
+    },
+    {
+      "beat": 6,
+      "text": "as",
+      "startMs": 19140,
+      "endMs": 19300
+    },
+    {
+      "beat": 6,
+      "text": "you",
+      "startMs": 19300,
+      "endMs": 19400
+    },
+    {
+      "beat": 6,
+      "text": "like.",
+      "startMs": 19400,
+      "endMs": 19600
+    },
+    {
+      "beat": 7,
+      "text": "You",
+      "startMs": 19700,
+      "endMs": 19780
+    },
+    {
+      "beat": 7,
+      "text": "can",
+      "startMs": 19780,
+      "endMs": 19920
+    },
+    {
+      "beat": 7,
+      "text": "grab",
+      "startMs": 19920,
+      "endMs": 20160
+    },
+    {
+      "beat": 7,
+      "text": "the",
+      "startMs": 20160,
+      "endMs": 20340
+    },
+    {
+      "beat": 7,
+      "text": "printable",
+      "startMs": 20340,
+      "endMs": 20700
+    },
+    {
+      "beat": 7,
+      "text": "version",
+      "startMs": 20700,
+      "endMs": 21040
+    },
+    {
+      "beat": 7,
+      "text": "right",
+      "startMs": 21040,
+      "endMs": 21300
+    },
+    {
+      "beat": 7,
+      "text": "from",
+      "startMs": 21300,
+      "endMs": 21500
+    },
+    {
+      "beat": 7,
+      "text": "the",
+      "startMs": 21500,
+      "endMs": 21600
+    },
+    {
+      "beat": 7,
+      "text": "link",
+      "startMs": 21600,
+      "endMs": 21800
+    },
+    {
+      "beat": 7,
+      "text": "in",
+      "startMs": 21800,
+      "endMs": 21920
+    },
+    {
+      "beat": 7,
+      "text": "my",
+      "startMs": 21920,
+      "endMs": 22080
+    },
+    {
+      "beat": 7,
+      "text": "bio.",
+      "startMs": 22080,
+      "endMs": 22320
+    }
+  ]
+}

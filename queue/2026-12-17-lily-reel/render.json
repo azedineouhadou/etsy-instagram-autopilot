@@ -1,0 +1,179 @@
+{
+  "template": "story-reel",
+  "backdrop": "mockups/mockup-3.jpg",
+  "beats": [
+    {
+      "say": "Never water this lily. It'll still bloom in December.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/image-1.jpg",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.45,
+          0.38,
+          1.8
+        ]
+      },
+      "emphasis": [
+        "December"
+      ]
+    },
+    {
+      "say": "Scrolling till midnight again? Swap it for petals.",
+      "scene": {
+        "kind": "contrast",
+        "before": "Scrolling till midnight",
+        "after": "Petals before bed"
+      },
+      "emphasis": [
+        "petals"
+      ]
+    },
+    {
+      "say": "Meet my lily coloring book. 50 pages.",
+      "scene": {
+        "kind": "cover",
+        "image": "mockups/mockup-1.jpg"
+      },
+      "stickers": [
+        {
+          "kind": "count",
+          "value": 50,
+          "label": "pages",
+          "on": "50"
+        }
+      ],
+      "emphasis": [
+        "lily"
+      ]
+    },
+    {
+      "say": "Elegant blooms, big bouquets, fine stippling on the petals.",
+      "scene": {
+        "kind": "pages",
+        "images": [
+          "interior/image-3.jpg",
+          "interior/image-4.jpg",
+          "interior/image-9.jpg"
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "chips",
+          "items": [
+            "Fine stippling",
+            "US Letter 8.5 x 11"
+          ],
+          "on": "stippling"
+        }
+      ],
+      "emphasis": [
+        "stippling"
+      ]
+    },
+    {
+      "say": "Your turn. Pencils, markers, gel pens, or a tablet?",
+      "scene": {
+        "kind": "zoom",
+        "image": "mockups/mockup-2.jpg",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.3
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "chips",
+          "items": [
+            "Pencils",
+            "Gel pens",
+            "Tablet"
+          ],
+          "on": "gel"
+        }
+      ],
+      "emphasis": [
+        "tablet"
+      ]
+    },
+    {
+      "say": "Pick one. Then watch it bloom, petal by petal.",
+      "scene": {
+        "kind": "zoom",
+        "image": "mockups/mockup-3.jpg",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.3,
+          0.55,
+          1.8
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "pill",
+          "text": "Blooming in December",
+          "on": "bloom"
+        }
+      ],
+      "emphasis": [
+        "bloom"
+      ]
+    },
+    {
+      "say": "Print it at 8.5 by 11 inches, as often as you like.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/image-6.jpg",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.55,
+          0.45,
+          1.5
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "stamp",
+          "text": "Print at home",
+          "on": "Print"
+        }
+      ],
+      "emphasis": [
+        "often"
+      ]
+    },
+    {
+      "say": "You can grab the printable version right from the link in my bio.",
+      "scene": {
+        "kind": "cta",
+        "image": "mockups/mockup-1.jpg",
+        "title": "Lily Flower Coloring Book",
+        "points": [
+          "50 pages for adults",
+          "Instant download"
+        ]
+      },
+      "emphasis": [
+        "bio"
+      ]
+    }
+  ]
+}
