@@ -1,0 +1,170 @@
+{
+  "template": "story-reel",
+  "backdrop": "mockups/mockup-04.jpg",
+  "beats": [
+    {
+      "say": "Shh. There's a fox asleep in this snow.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/page-03.png",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.45,
+          0.45,
+          1.8
+        ]
+      },
+      "emphasis": [
+        "asleep"
+      ]
+    },
+    {
+      "say": "And you? Still answering emails on the couch.",
+      "scene": {
+        "kind": "contrast",
+        "before": "Emails on the couch",
+        "after": "One fox, one marker"
+      },
+      "emphasis": [
+        "emails"
+      ]
+    },
+    {
+      "say": "Meet my winter wildlife coloring book. 50 pages, one marker.",
+      "scene": {
+        "kind": "cover",
+        "image": "mockups/mockup-01.jpg"
+      },
+      "stickers": [
+        {
+          "kind": "count",
+          "value": 50,
+          "label": "pages",
+          "on": "50"
+        }
+      ],
+      "emphasis": [
+        "wildlife"
+      ]
+    },
+    {
+      "say": "Cardinals, snowy owls, polar bears, and a very proud wolf.",
+      "scene": {
+        "kind": "pages",
+        "images": [
+          "interior/page-01.png",
+          "interior/page-02.png",
+          "interior/page-06.png",
+          "interior/page-09.png"
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "chips",
+          "items": [
+            "No repeats",
+            "PDF + PNG"
+          ],
+          "on": "polar"
+        }
+      ],
+      "emphasis": [
+        "wolf"
+      ]
+    },
+    {
+      "say": "Your turn. One marker, one animal. Orange for the fox.",
+      "scene": {
+        "kind": "zoom",
+        "image": "mockups/mockup-03.jpg",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.45,
+          0.6,
+          1.5
+        ]
+      },
+      "emphasis": [
+        "Orange"
+      ]
+    },
+    {
+      "say": "Red for the cardinal. Icy blue for the owl.",
+      "scene": {
+        "kind": "zoom",
+        "image": "mockups/mockup-04.jpg",
+        "from": [
+          0.3,
+          0.45,
+          1.4
+        ],
+        "to": [
+          0.6,
+          0.6,
+          1.4
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "pill",
+          "text": "One color. Done.",
+          "on": "cardinal"
+        }
+      ],
+      "emphasis": [
+        "Red",
+        "blue"
+      ]
+    },
+    {
+      "say": "The background's already black. You just fill in the fur.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/page-10.png",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.5
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "stamp",
+          "text": "Just one color",
+          "on": "black"
+        }
+      ],
+      "emphasis": [
+        "fur"
+      ]
+    },
+    {
+      "say": "You can grab the printable version right from the link in my bio.",
+      "scene": {
+        "kind": "cta",
+        "image": "mockups/mockup-01.jpg",
+        "title": "Monochrome Winter Wildlife Coloring Book",
+        "points": [
+          "50 pages for adults",
+          "Instant download"
+        ]
+      },
+      "emphasis": [
+        "bio"
+      ]
+    }
+  ]
+}

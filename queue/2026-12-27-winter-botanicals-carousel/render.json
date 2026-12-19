@@ -1,0 +1,43 @@
+{
+  "template": "carousel",
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "Monochrome Winter Botanicals",
+      "headline": "What day is it? Doesn't matter. Color this.",
+      "subline": "50 one-color winter pages for adults, no Christmas theme",
+      "image": "mockups/mockup-03.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "1. A rose with ice on its petals",
+      "image": "interior/page-03.png"
+    },
+    {
+      "kind": "page",
+      "caption": "2. The detailed one: a pinecone and snowflake mandala",
+      "image": "interior/page-02.png"
+    },
+    {
+      "kind": "page",
+      "caption": "3. Winter flowers coming up through the snow",
+      "image": "interior/page-09.png"
+    },
+    {
+      "kind": "page",
+      "caption": "4. The relaxed one: birch trees and fresh snow",
+      "image": "interior/page-04.png"
+    },
+    {
+      "kind": "cta",
+      "headline": "50 winter pages, relaxed to detailed",
+      "image": "mockups/mockup-01.jpg",
+      "points": [
+        "Big black areas, crisp white shapes",
+        "8.5 x 11 in at 300 DPI, PDF + PNG",
+        "5 printable covers, instant download"
+      ],
+      "cta": "Link in bio"
+    }
+  ]
+}

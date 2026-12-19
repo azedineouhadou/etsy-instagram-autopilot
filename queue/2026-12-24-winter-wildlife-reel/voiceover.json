@@ -1,0 +1,483 @@
+{
+  "scriptHash": "b92b65acb587250e",
+  "beats": [
+    77,
+    75,
+    99,
+    101,
+    90,
+    63,
+    72,
+    123
+  ],
+  "words": [
+    {
+      "beat": 0,
+      "text": "Shh.",
+      "startMs": 420,
+      "endMs": 660
+    },
+    {
+      "beat": 0,
+      "text": "There's",
+      "startMs": 780,
+      "endMs": 980
+    },
+    {
+      "beat": 0,
+      "text": "a",
+      "startMs": 980,
+      "endMs": 1060
+    },
+    {
+      "beat": 0,
+      "text": "fox",
+      "startMs": 1060,
+      "endMs": 1420
+    },
+    {
+      "beat": 0,
+      "text": "asleep",
+      "startMs": 1420,
+      "endMs": 1780
+    },
+    {
+      "beat": 0,
+      "text": "in",
+      "startMs": 1780,
+      "endMs": 2000
+    },
+    {
+      "beat": 0,
+      "text": "this",
+      "startMs": 2000,
+      "endMs": 2180
+    },
+    {
+      "beat": 0,
+      "text": "snow.",
+      "startMs": 2180,
+      "endMs": 2480
+    },
+    {
+      "beat": 1,
+      "text": "And",
+      "startMs": 2680,
+      "endMs": 3040
+    },
+    {
+      "beat": 1,
+      "text": "you?",
+      "startMs": 3040,
+      "endMs": 3260
+    },
+    {
+      "beat": 1,
+      "text": "Still",
+      "startMs": 3400,
+      "endMs": 3720
+    },
+    {
+      "beat": 1,
+      "text": "answering",
+      "startMs": 3720,
+      "endMs": 4100
+    },
+    {
+      "beat": 1,
+      "text": "emails",
+      "startMs": 4100,
+      "endMs": 4440
+    },
+    {
+      "beat": 1,
+      "text": "on",
+      "startMs": 4440,
+      "endMs": 4620
+    },
+    {
+      "beat": 1,
+      "text": "the",
+      "startMs": 4620,
+      "endMs": 4720
+    },
+    {
+      "beat": 1,
+      "text": "couch.",
+      "startMs": 4720,
+      "endMs": 4980
+    },
+    {
+      "beat": 2,
+      "text": "Meet",
+      "startMs": 5120,
+      "endMs": 5260
+    },
+    {
+      "beat": 2,
+      "text": "my",
+      "startMs": 5260,
+      "endMs": 5440
+    },
+    {
+      "beat": 2,
+      "text": "winter",
+      "startMs": 5440,
+      "endMs": 5720
+    },
+    {
+      "beat": 2,
+      "text": "wildlife",
+      "startMs": 5720,
+      "endMs": 6260
+    },
+    {
+      "beat": 2,
+      "text": "coloring",
+      "startMs": 6260,
+      "endMs": 6620
+    },
+    {
+      "beat": 2,
+      "text": "book.",
+      "startMs": 6620,
+      "endMs": 6920
+    },
+    {
+      "beat": 2,
+      "text": "50",
+      "startMs": 7060,
+      "endMs": 7260
+    },
+    {
+      "beat": 2,
+      "text": "pages,",
+      "startMs": 7260,
+      "endMs": 7620
+    },
+    {
+      "beat": 2,
+      "text": "one",
+      "startMs": 7740,
+      "endMs": 7880
+    },
+    {
+      "beat": 2,
+      "text": "marker.",
+      "startMs": 7880,
+      "endMs": 8200
+    },
+    {
+      "beat": 3,
+      "text": "Cardinals,",
+      "startMs": 8520,
+      "endMs": 8920
+    },
+    {
+      "beat": 3,
+      "text": "snowy",
+      "startMs": 9140,
+      "endMs": 9440
+    },
+    {
+      "beat": 3,
+      "text": "owls,",
+      "startMs": 9440,
+      "endMs": 9780
+    },
+    {
+      "beat": 3,
+      "text": "polar",
+      "startMs": 9900,
+      "endMs": 10120
+    },
+    {
+      "beat": 3,
+      "text": "bears,",
+      "startMs": 10120,
+      "endMs": 10440
+    },
+    {
+      "beat": 3,
+      "text": "and",
+      "startMs": 10580,
+      "endMs": 10600
+    },
+    {
+      "beat": 3,
+      "text": "a",
+      "startMs": 10600,
+      "endMs": 10700
+    },
+    {
+      "beat": 3,
+      "text": "very",
+      "startMs": 10700,
+      "endMs": 10900
+    },
+    {
+      "beat": 3,
+      "text": "proud",
+      "startMs": 10900,
+      "endMs": 11260
+    },
+    {
+      "beat": 3,
+      "text": "wolf.",
+      "startMs": 11260,
+      "endMs": 11640
+    },
+    {
+      "beat": 4,
+      "text": "Your",
+      "startMs": 11820,
+      "endMs": 12100
+    },
+    {
+      "beat": 4,
+      "text": "turn.",
+      "startMs": 12100,
+      "endMs": 12380
+    },
+    {
+      "beat": 4,
+      "text": "One",
+      "startMs": 12580,
+      "endMs": 12800
+    },
+    {
+      "beat": 4,
+      "text": "marker,",
+      "startMs": 12800,
+      "endMs": 13120
+    },
+    {
+      "beat": 4,
+      "text": "one",
+      "startMs": 13240,
+      "endMs": 13380
+    },
+    {
+      "beat": 4,
+      "text": "animal.",
+      "startMs": 13380,
+      "endMs": 13720
+    },
+    {
+      "beat": 4,
+      "text": "Orange",
+      "startMs": 13860,
+      "endMs": 14060
+    },
+    {
+      "beat": 4,
+      "text": "for",
+      "startMs": 14060,
+      "endMs": 14200
+    },
+    {
+      "beat": 4,
+      "text": "the",
+      "startMs": 14200,
+      "endMs": 14340
+    },
+    {
+      "beat": 4,
+      "text": "fox.",
+      "startMs": 14340,
+      "endMs": 14680
+    },
+    {
+      "beat": 5,
+      "text": "Red",
+      "startMs": 14800,
+      "endMs": 14940
+    },
+    {
+      "beat": 5,
+      "text": "for",
+      "startMs": 14940,
+      "endMs": 15080
+    },
+    {
+      "beat": 5,
+      "text": "the",
+      "startMs": 15080,
+      "endMs": 15240
+    },
+    {
+      "beat": 5,
+      "text": "cardinal.",
+      "startMs": 15240,
+      "endMs": 15600
+    },
+    {
+      "beat": 5,
+      "text": "Icy",
+      "startMs": 15720,
+      "endMs": 15960
+    },
+    {
+      "beat": 5,
+      "text": "blue",
+      "startMs": 15960,
+      "endMs": 16160
+    },
+    {
+      "beat": 5,
+      "text": "for",
+      "startMs": 16160,
+      "endMs": 16340
+    },
+    {
+      "beat": 5,
+      "text": "the",
+      "startMs": 16340,
+      "endMs": 16480
+    },
+    {
+      "beat": 5,
+      "text": "owl.",
+      "startMs": 16480,
+      "endMs": 16740
+    },
+    {
+      "beat": 6,
+      "text": "The",
+      "startMs": 16940,
+      "endMs": 17100
+    },
+    {
+      "beat": 6,
+      "text": "background's",
+      "startMs": 17100,
+      "endMs": 17560
+    },
+    {
+      "beat": 6,
+      "text": "already",
+      "startMs": 17560,
+      "endMs": 17760
+    },
+    {
+      "beat": 6,
+      "text": "black.",
+      "startMs": 17760,
+      "endMs": 18060
+    },
+    {
+      "beat": 6,
+      "text": "You",
+      "startMs": 18060,
+      "endMs": 18260
+    },
+    {
+      "beat": 6,
+      "text": "just",
+      "startMs": 18260,
+      "endMs": 18420
+    },
+    {
+      "beat": 6,
+      "text": "fill",
+      "startMs": 18420,
+      "endMs": 18620
+    },
+    {
+      "beat": 6,
+      "text": "in",
+      "startMs": 18620,
+      "endMs": 18760
+    },
+    {
+      "beat": 6,
+      "text": "the",
+      "startMs": 18760,
+      "endMs": 18860
+    },
+    {
+      "beat": 6,
+      "text": "fur.",
+      "startMs": 18860,
+      "endMs": 19140
+    },
+    {
+      "beat": 7,
+      "text": "You",
+      "startMs": 19320,
+      "endMs": 19520
+    },
+    {
+      "beat": 7,
+      "text": "can",
+      "startMs": 19520,
+      "endMs": 19700
+    },
+    {
+      "beat": 7,
+      "text": "grab",
+      "startMs": 19700,
+      "endMs": 20080
+    },
+    {
+      "beat": 7,
+      "text": "the",
+      "startMs": 20080,
+      "endMs": 20280
+    },
+    {
+      "beat": 7,
+      "text": "printable",
+      "startMs": 20280,
+      "endMs": 20640
+    },
+    {
+      "beat": 7,
+      "text": "version",
+      "startMs": 20640,
+      "endMs": 20980
+    },
+    {
+      "beat": 7,
+      "text": "right",
+      "startMs": 20980,
+      "endMs": 21240
+    },
+    {
+      "beat": 7,
+      "text": "from",
+      "startMs": 21240,
+      "endMs": 21440
+    },
+    {
+      "beat": 7,
+      "text": "the",
+      "startMs": 21440,
+      "endMs": 21580
+    },
+    {
+      "beat": 7,
+      "text": "link",
+      "startMs": 21580,
+      "endMs": 21760
+    },
+    {
+      "beat": 7,
+      "text": "in",
+      "startMs": 21760,
+      "endMs": 21880
+    },
+    {
+      "beat": 7,
+      "text": "my",
+      "startMs": 21880,
+      "endMs": 22040
+    },
+    {
+      "beat": 7,
+      "text": "bio.",
+      "startMs": 22040,
+      "endMs": 22340
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "template": "story-reel",
+  "backdrop": "mockups/1.jpg",
+  "beats": [
+    {
+      "say": "Tinsel is hiding in this puzzle. Can your kids spot it?",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/aa_christmas_puzzle_5.jpg",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.45,
+          0.45,
+          1.5
+        ]
+      },
+      "emphasis": [
+        "Tinsel"
+      ]
+    },
+    {
+      "say": "School's out, and the tablet's already on.",
+      "scene": {
+        "kind": "contrast",
+        "before": "Tablet before breakfast",
+        "after": "Puzzles at the table"
+      },
+      "emphasis": [
+        "tablet's"
+      ]
+    },
+    {
+      "say": "Meet my Christmas word search book. 50 puzzles, all large print.",
+      "scene": {
+        "kind": "cover",
+        "image": "mockups/1.jpg"
+      },
+      "emphasis": [
+        "large"
+      ]
+    },
+    {
+      "say": "Stockings, cookies, snowmen, and one Christmas goose.",
+      "scene": {
+        "kind": "pages",
+        "images": [
+          "interior/aa_christmas_puzzle_5.jpg",
+          "interior/aa_christmas_puzzle_7.jpg",
+          "interior/aa_christmas_puzzle_8.jpg"
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "chips",
+          "items": [
+            "Large print",
+            "One puzzle per page"
+          ],
+          "on": "snowmen"
+        }
+      ],
+      "emphasis": [
+        "goose"
+      ]
+    },
+    {
+      "say": "So, did you find tinsel? It was right here.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/aa_christmas_puzzle_5.jpg",
+        "from": [
+          0.5,
+          0.5,
+          1.2
+        ],
+        "to": [
+          0.3,
+          0.5,
+          1.9
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "circle",
+          "x": 0.25,
+          "y": 0.509,
+          "r": 0.19,
+          "on": "tinsel"
+        }
+      ],
+      "emphasis": [
+        "here"
+      ]
+    },
+    {
+      "say": "One page, two pencils, and a quiet half hour before dinner.",
+      "scene": {
+        "kind": "zoom",
+        "image": "mockups/3.jpg",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.55,
+          0.55,
+          1.35
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "pill",
+          "text": "What tablet?",
+          "on": "quiet"
+        }
+      ],
+      "emphasis": [
+        "quiet"
+      ]
+    },
+    {
+      "say": "Print it tonight. No shipping, nothing to wait for.",
+      "scene": {
+        "kind": "zoom",
+        "image": "mockups/2.jpg",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.35
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "stamp",
+          "text": "Instant download",
+          "on": "tonight"
+        }
+      ],
+      "emphasis": [
+        "tonight"
+      ]
+    },
+    {
+      "say": "You can grab the printable version right from the link in my bio.",
+      "scene": {
+        "kind": "cta",
+        "image": "mockups/1.jpg",
+        "title": "Christmas Word Search Puzzle Book",
+        "points": [
+          "50 large print puzzles",
+          "Instant download"
+        ]
+      },
+      "emphasis": [
+        "bio"
+      ]
+    }
+  ]
+}

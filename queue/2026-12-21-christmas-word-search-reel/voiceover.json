@@ -1,0 +1,483 @@
+{
+  "scriptHash": "9ed0ca70b874171a",
+  "beats": [
+    100,
+    60,
+    112,
+    98,
+    71,
+    86,
+    76,
+    116
+  ],
+  "words": [
+    {
+      "beat": 0,
+      "text": "Tinsel",
+      "startMs": 420,
+      "endMs": 1100
+    },
+    {
+      "beat": 0,
+      "text": "is",
+      "startMs": 1100,
+      "endMs": 1280
+    },
+    {
+      "beat": 0,
+      "text": "hiding",
+      "startMs": 1280,
+      "endMs": 1580
+    },
+    {
+      "beat": 0,
+      "text": "in",
+      "startMs": 1580,
+      "endMs": 1780
+    },
+    {
+      "beat": 0,
+      "text": "this",
+      "startMs": 1780,
+      "endMs": 1940
+    },
+    {
+      "beat": 0,
+      "text": "puzzle.",
+      "startMs": 1940,
+      "endMs": 2260
+    },
+    {
+      "beat": 0,
+      "text": "Can",
+      "startMs": 2260,
+      "endMs": 2480
+    },
+    {
+      "beat": 0,
+      "text": "your",
+      "startMs": 2480,
+      "endMs": 2600
+    },
+    {
+      "beat": 0,
+      "text": "kids",
+      "startMs": 2600,
+      "endMs": 2840
+    },
+    {
+      "beat": 0,
+      "text": "spot",
+      "startMs": 2840,
+      "endMs": 3180
+    },
+    {
+      "beat": 0,
+      "text": "it?",
+      "startMs": 3180,
+      "endMs": 3320
+    },
+    {
+      "beat": 1,
+      "text": "School's",
+      "startMs": 3320,
+      "endMs": 3960
+    },
+    {
+      "beat": 1,
+      "text": "out,",
+      "startMs": 3960,
+      "endMs": 4100
+    },
+    {
+      "beat": 1,
+      "text": "and",
+      "startMs": 4100,
+      "endMs": 4260
+    },
+    {
+      "beat": 1,
+      "text": "the",
+      "startMs": 4260,
+      "endMs": 4360
+    },
+    {
+      "beat": 1,
+      "text": "tablet's",
+      "startMs": 4360,
+      "endMs": 4820
+    },
+    {
+      "beat": 1,
+      "text": "already",
+      "startMs": 4820,
+      "endMs": 5060
+    },
+    {
+      "beat": 1,
+      "text": "on.",
+      "startMs": 5060,
+      "endMs": 5340
+    },
+    {
+      "beat": 2,
+      "text": "Meet",
+      "startMs": 5340,
+      "endMs": 5780
+    },
+    {
+      "beat": 2,
+      "text": "my",
+      "startMs": 5780,
+      "endMs": 5960
+    },
+    {
+      "beat": 2,
+      "text": "Christmas",
+      "startMs": 5960,
+      "endMs": 6380
+    },
+    {
+      "beat": 2,
+      "text": "word",
+      "startMs": 6380,
+      "endMs": 6620
+    },
+    {
+      "beat": 2,
+      "text": "search",
+      "startMs": 6620,
+      "endMs": 6960
+    },
+    {
+      "beat": 2,
+      "text": "book.",
+      "startMs": 6960,
+      "endMs": 7260
+    },
+    {
+      "beat": 2,
+      "text": "50",
+      "startMs": 7260,
+      "endMs": 7680
+    },
+    {
+      "beat": 2,
+      "text": "puzzles,",
+      "startMs": 7680,
+      "endMs": 8120
+    },
+    {
+      "beat": 2,
+      "text": "all",
+      "startMs": 8120,
+      "endMs": 8420
+    },
+    {
+      "beat": 2,
+      "text": "large",
+      "startMs": 8420,
+      "endMs": 8740
+    },
+    {
+      "beat": 2,
+      "text": "print.",
+      "startMs": 8740,
+      "endMs": 9080
+    },
+    {
+      "beat": 3,
+      "text": "Stockings,",
+      "startMs": 9080,
+      "endMs": 9980
+    },
+    {
+      "beat": 3,
+      "text": "cookies,",
+      "startMs": 9980,
+      "endMs": 10420
+    },
+    {
+      "beat": 3,
+      "text": "snowmen,",
+      "startMs": 10420,
+      "endMs": 11160
+    },
+    {
+      "beat": 3,
+      "text": "and",
+      "startMs": 11160,
+      "endMs": 11360
+    },
+    {
+      "beat": 3,
+      "text": "one",
+      "startMs": 11360,
+      "endMs": 11580
+    },
+    {
+      "beat": 3,
+      "text": "Christmas",
+      "startMs": 11580,
+      "endMs": 12060
+    },
+    {
+      "beat": 3,
+      "text": "goose.",
+      "startMs": 12060,
+      "endMs": 12340
+    },
+    {
+      "beat": 4,
+      "text": "So,",
+      "startMs": 12340,
+      "endMs": 12760
+    },
+    {
+      "beat": 4,
+      "text": "did",
+      "startMs": 12760,
+      "endMs": 13020
+    },
+    {
+      "beat": 4,
+      "text": "you",
+      "startMs": 13020,
+      "endMs": 13140
+    },
+    {
+      "beat": 4,
+      "text": "find",
+      "startMs": 13140,
+      "endMs": 13380
+    },
+    {
+      "beat": 4,
+      "text": "tinsel?",
+      "startMs": 13380,
+      "endMs": 13780
+    },
+    {
+      "beat": 4,
+      "text": "It",
+      "startMs": 13780,
+      "endMs": 14220
+    },
+    {
+      "beat": 4,
+      "text": "was",
+      "startMs": 14220,
+      "endMs": 14340
+    },
+    {
+      "beat": 4,
+      "text": "right",
+      "startMs": 14340,
+      "endMs": 14520
+    },
+    {
+      "beat": 4,
+      "text": "here.",
+      "startMs": 14520,
+      "endMs": 14700
+    },
+    {
+      "beat": 5,
+      "text": "One",
+      "startMs": 14700,
+      "endMs": 14960
+    },
+    {
+      "beat": 5,
+      "text": "page,",
+      "startMs": 14960,
+      "endMs": 15300
+    },
+    {
+      "beat": 5,
+      "text": "two",
+      "startMs": 15300,
+      "endMs": 15500
+    },
+    {
+      "beat": 5,
+      "text": "pencils,",
+      "startMs": 15500,
+      "endMs": 15900
+    },
+    {
+      "beat": 5,
+      "text": "and",
+      "startMs": 15900,
+      "endMs": 16120
+    },
+    {
+      "beat": 5,
+      "text": "a",
+      "startMs": 16120,
+      "endMs": 16220
+    },
+    {
+      "beat": 5,
+      "text": "quiet",
+      "startMs": 16220,
+      "endMs": 16500
+    },
+    {
+      "beat": 5,
+      "text": "half",
+      "startMs": 16500,
+      "endMs": 16760
+    },
+    {
+      "beat": 5,
+      "text": "hour",
+      "startMs": 16760,
+      "endMs": 17000
+    },
+    {
+      "beat": 5,
+      "text": "before",
+      "startMs": 17000,
+      "endMs": 17280
+    },
+    {
+      "beat": 5,
+      "text": "dinner.",
+      "startMs": 17280,
+      "endMs": 17580
+    },
+    {
+      "beat": 6,
+      "text": "Print",
+      "startMs": 17580,
+      "endMs": 18120
+    },
+    {
+      "beat": 6,
+      "text": "it",
+      "startMs": 18120,
+      "endMs": 18260
+    },
+    {
+      "beat": 6,
+      "text": "tonight.",
+      "startMs": 18260,
+      "endMs": 18540
+    },
+    {
+      "beat": 6,
+      "text": "No",
+      "startMs": 18540,
+      "endMs": 18840
+    },
+    {
+      "beat": 6,
+      "text": "shipping,",
+      "startMs": 18840,
+      "endMs": 19220
+    },
+    {
+      "beat": 6,
+      "text": "nothing",
+      "startMs": 19220,
+      "endMs": 19480
+    },
+    {
+      "beat": 6,
+      "text": "to",
+      "startMs": 19480,
+      "endMs": 19700
+    },
+    {
+      "beat": 6,
+      "text": "wait",
+      "startMs": 19700,
+      "endMs": 19880
+    },
+    {
+      "beat": 6,
+      "text": "for.",
+      "startMs": 19880,
+      "endMs": 20100
+    },
+    {
+      "beat": 7,
+      "text": "You",
+      "startMs": 20100,
+      "endMs": 20320
+    },
+    {
+      "beat": 7,
+      "text": "can",
+      "startMs": 20320,
+      "endMs": 20440
+    },
+    {
+      "beat": 7,
+      "text": "grab",
+      "startMs": 20440,
+      "endMs": 20680
+    },
+    {
+      "beat": 7,
+      "text": "the",
+      "startMs": 20680,
+      "endMs": 20840
+    },
+    {
+      "beat": 7,
+      "text": "printable",
+      "startMs": 20840,
+      "endMs": 21220
+    },
+    {
+      "beat": 7,
+      "text": "version",
+      "startMs": 21220,
+      "endMs": 21520
+    },
+    {
+      "beat": 7,
+      "text": "right",
+      "startMs": 21520,
+      "endMs": 21760
+    },
+    {
+      "beat": 7,
+      "text": "from",
+      "startMs": 21760,
+      "endMs": 21960
+    },
+    {
+      "beat": 7,
+      "text": "the",
+      "startMs": 21960,
+      "endMs": 22100
+    },
+    {
+      "beat": 7,
+      "text": "link",
+      "startMs": 22100,
+      "endMs": 22360
+    },
+    {
+      "beat": 7,
+      "text": "in",
+      "startMs": 22360,
+      "endMs": 22520
+    },
+    {
+      "beat": 7,
+      "text": "my",
+      "startMs": 22520,
+      "endMs": 22680
+    },
+    {
+      "beat": 7,
+      "text": "bio.",
+      "startMs": 22680,
+      "endMs": 22960
+    }
+  ]
+}
