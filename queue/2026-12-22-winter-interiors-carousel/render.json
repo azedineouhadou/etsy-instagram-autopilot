@@ -1,0 +1,43 @@
+{
+  "template": "carousel",
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "Monochrome Winter Interiors",
+      "headline": "4 rooms to hide in this winter",
+      "subline": "From a book of 50 cozy one-color pages for adults",
+      "image": "mockups/mockup-02.jpg"
+    },
+    {
+      "kind": "page",
+      "caption": "1. The armchair by the stone fireplace",
+      "image": "interior/page-01.png"
+    },
+    {
+      "kind": "page",
+      "caption": "2. The attic nook under a round window",
+      "image": "interior/page-07.png"
+    },
+    {
+      "kind": "page",
+      "caption": "3. The kitchen, with the stove lit and bread out",
+      "image": "interior/page-05.png"
+    },
+    {
+      "kind": "page",
+      "caption": "4. A bubble bath while it snows outside",
+      "image": "interior/page-10.png"
+    },
+    {
+      "kind": "cta",
+      "headline": "Stay in. You've got 50 pages.",
+      "image": "mockups/mockup-01.jpg",
+      "points": [
+        "Solid black backgrounds, so one marker is enough",
+        "8.5 x 11 in at 300 DPI, PDF + PNG",
+        "5 printable covers, instant download"
+      ],
+      "cta": "Link in bio"
+    }
+  ]
+}
