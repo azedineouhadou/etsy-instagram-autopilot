@@ -4,11 +4,20 @@ export const CONTENT_RULES = {
   carouselMinSlides: 2,
   carouselMaxSlides: 6,
   carouselRecommendedMinSlides: 5,
-  // Story reel: hard limits in the spec, recommended ranges as validator warnings (25–28 s at about 3 words a second)
+  // The on-screen hook is read in the first second, before most people have sound on
+  hookMaxWords: 8,
+  hookMaxChars: 44,
+  // Story reel: hard limits in the spec, recommended ranges as validator warnings (about 18–24 s with pauses)
   storyBeatsMin: 4,
   storyBeatsMax: 12,
-  storyRecommendedBeats: [6, 10],
-  storyRecommendedWords: [70, 80],
+  storyRecommendedBeats: [5, 8],
+  storyRecommendedWords: [40, 56],
+  // First spoken line: longer than this and the point lands after people have swiped
+  hookSayMaxWords: 12,
+  // Pauses included. The owner picked 156 by ear; 164 was too fast and 127 too slow
+  storyPace: [145, 162],
+  // The on-screen hook must name what the shop sells: a hook that could sell anything stops the wrong people
+  hookNiche: /\b(colou?r\w*|pages?|books?|puzzles?|word search\w*|workbooks?|mazes?)\b/i,
 } as const;
 
 /**

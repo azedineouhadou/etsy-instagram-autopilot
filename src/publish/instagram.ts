@@ -6,7 +6,7 @@ export type ContainerStatus = 'FINISHED' | 'IN_PROGRESS' | 'ERROR' | 'EXPIRED' |
 export interface InstagramApi {
   createImage(p: { imageUrl: string; caption?: string; altText?: string; carouselItem?: boolean }): Promise<string>;
   createCarousel(p: { children: string[]; caption: string }): Promise<string>;
-  createReel(p: { videoUrl: string; coverUrl?: string; caption: string; shareToFeed: boolean }): Promise<string>;
+  createReel(p: { videoUrl: string; coverUrl?: string; caption: string; shareToFeed: boolean; trial?: boolean }): Promise<string>;
   containerStatus(containerId: string): Promise<{ status: ContainerStatus; detail?: string }>;
   publish(containerId: string): Promise<string>;
   permalink(mediaId: string): Promise<string | undefined>;
@@ -58,13 +58,15 @@ export class InstagramClient implements InstagramApi {
     return this.id(res);
   }
 
-  async createReel(p: { videoUrl: string; coverUrl?: string; caption: string; shareToFeed: boolean }) {
+  async createReel(p: { videoUrl: string; coverUrl?: string; caption: string; shareToFeed: boolean; trial?: boolean }) {
     const res = await this.post(`/${this.opts.userId}/media`, {
       media_type: 'REELS',
       video_url: p.videoUrl,
       cover_url: p.coverUrl,
       caption: p.caption,
       share_to_feed: String(p.shareToFeed),
+      // SS_PERFORMANCE: Instagram shares it with followers by itself if non-followers like it (MANUAL = only from the app)
+      trial_params: p.trial ? JSON.stringify({ graduation_strategy: 'SS_PERFORMANCE' }) : undefined,
     });
     return this.id(res);
   }
@@ -98,6 +100,16 @@ export class InstagramClient implements InstagramApi {
     const res = await this.send('/refresh_access_token', `https://graph.instagram.com/refresh_access_token?${query}`, { method: 'GET' });
     if (typeof res.access_token !== 'string') throw new InstagramApiError('refresh response had no access_token', 200);
     return { accessToken: res.access_token, expiresInSeconds: Number(res.expires_in ?? 0) };
+  }
+
+  /**
+   * How a published post did. Needs the instagram_business_manage_insights permission; numbers can lag 48 h.
+   * Metrics Instagram has no data for are left out.
+   */
+  async insights(mediaId: string, metrics: readonly string[]): Promise<Record<string, number>> {
+    const res = await this.get(`/${mediaId}/insights`, { metric: metrics.join(',') });
+    const rows = (res.data ?? []) as { name?: string; values?: { value?: unknown }[] }[];
+    return Object.fromEntries(rows.flatMap((r) => (r.name && typeof r.values?.[0]?.value === 'number' ? [[r.name, r.values[0].value]] : [])));
   }
 
   async quota() {
@@ -163,10 +175,10 @@ export class DryRunInstagram implements InstagramApi {
   async createCarousel(p: { children: string[]; caption: string }) {
     return this.fake('container', `create carousel  ${p.children.length} items  caption: ${preview(p.caption)}`);
   }
-  async createReel(p: { videoUrl: string; coverUrl?: string; caption: string; shareToFeed: boolean }) {
+  async createReel(p: { videoUrl: string; coverUrl?: string; caption: string; shareToFeed: boolean; trial?: boolean }) {
     return this.fake(
       'container',
-      `create reel  ${p.videoUrl}  cover: ${p.coverUrl ?? '-'}  share_to_feed: ${p.shareToFeed}  caption: ${preview(p.caption)}`,
+      `create ${p.trial ? 'trial reel' : 'reel'}  ${p.videoUrl}  cover: ${p.coverUrl ?? '-'}  share_to_feed: ${p.shareToFeed}  caption: ${preview(p.caption)}`,
     );
   }
   async containerStatus(containerId: string) {

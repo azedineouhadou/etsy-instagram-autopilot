@@ -1,0 +1,137 @@
+{
+  "template": "story-reel",
+  "backdrop": "interior/(1).png",
+  "cover": 0,
+  "hook": {
+    "text": "Can you find LAUGHTER in this puzzle?",
+    "emphasis": [
+      "LAUGHTER"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Can you find laughter in this word search puzzle?",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/(5).png",
+        "from": [
+          0.5,
+          0.45,
+          1.15
+        ],
+        "to": [
+          0.5,
+          0.45,
+          1.4
+        ]
+      }
+    },
+    {
+      "say": "Shared meals is the easy one. Top row.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/(5).png",
+        "from": [
+          0.5,
+          0.45,
+          1.4
+        ],
+        "to": [
+          0.45,
+          0.32,
+          1.6
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "circle",
+          "x": 0.41,
+          "y": 0.255,
+          "r": 0.24,
+          "on": "meals"
+        }
+      ],
+      "emphasis": [
+        "Top"
+      ]
+    },
+    {
+      "say": "The letters are big and clear, so nobody's squinting.",
+      "scene": {
+        "kind": "contrast",
+        "before": "Tiny newspaper print",
+        "after": "Big, clear letters"
+      },
+      "emphasis": [
+        "big",
+        "clear"
+      ]
+    },
+    {
+      "say": "There it is. Laughter, third row from the bottom.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/(5).png",
+        "from": [
+          0.5,
+          0.45,
+          1.2
+        ],
+        "to": [
+          0.52,
+          0.6,
+          1.8
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "circle",
+          "x": 0.52,
+          "y": 0.625,
+          "r": 0.18,
+          "on": "Laughter"
+        }
+      ],
+      "emphasis": [
+        "Laughter"
+      ]
+    },
+    {
+      "say": "100 puzzles, and all the solutions are in there too.",
+      "scene": {
+        "kind": "pages",
+        "images": [
+          "interior/(3).png",
+          "interior/(4).png",
+          "interior/(7).png"
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "count",
+          "value": 100,
+          "label": "puzzles",
+          "on": "100"
+        }
+      ],
+      "emphasis": [
+        "solutions"
+      ]
+    },
+    {
+      "say": "It's in my bio. Send it to your puzzle person.",
+      "scene": {
+        "kind": "cta",
+        "image": "interior/(1).png",
+        "title": "Large Print Word Search",
+        "points": [
+          "100 puzzles + solutions",
+          "Instant download"
+        ]
+      },
+      "emphasis": [
+        "puzzle"
+      ]
+    }
+  ]
+}

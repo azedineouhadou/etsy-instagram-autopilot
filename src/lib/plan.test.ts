@@ -41,12 +41,12 @@ function posted(listingId: string, date: string): Post {
 const WEEK = ['2026-10-26', '2026-10-27', '2026-10-28', '2026-10-29', '2026-11-01'].map(slot);
 
 describe('formatMix', () => {
-  it('5 posts: 2 reels, 2 carousels, 1 single image, never the same format twice in a row', () => {
-    assert.deepEqual(formatMix(5), ['reel', 'carousel', 'spotlight', 'reel', 'carousel']);
+  it('5 posts: 4 reels and 1 carousel', () => {
+    assert.deepEqual(formatMix(5), ['reel', 'carousel', 'reel', 'reel', 'reel']);
   });
-  it('small weeks still get a reel', () => {
+  it('small weeks are reels first', () => {
     assert.deepEqual(formatMix(1), ['reel']);
-    assert.deepEqual(formatMix(3), ['reel', 'carousel', 'carousel']);
+    assert.deepEqual(formatMix(3), ['reel', 'carousel', 'reel']);
   });
 });
 

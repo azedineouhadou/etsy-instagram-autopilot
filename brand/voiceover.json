@@ -1,7 +1,9 @@
 {
   "profileId": "efcc653d",
-  "speed": 1.0,
+  "speed": 0.9,
+  "samplePace": 0.9,
   "steps": 32,
   "seed": 42,
-  "language": "English"
+  "language": "English",
+  "pauses": { "hook": 650, "beat": 500, "sentence": 350 }
 }

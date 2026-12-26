@@ -6,7 +6,8 @@ import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { PATHS } from '../lib/library.js';
 import { readStoryVoiceover } from '../lib/voiceover.js';
-import { renderSpec, type RenderSpec, type StoryTiming } from '../render/spec.js';
+import { colorizePage } from '../render/colorize.js';
+import { renderSpec, type ColorLayer, type RenderSpec, type StoryTiming } from '../render/spec.js';
 import { coverFrame, FPS, MUSIC_LUFS, silentTiming, totalFrames } from '../video/story/timeline.js';
 import { reelTiming } from '../video/timing.js';
 
@@ -50,6 +51,7 @@ function imagesOf(spec: RenderSpec): string[] {
         ...spec.beats.flatMap(({ scene }) => {
           switch (scene.kind) {
             case 'zoom':
+            case 'color':
             case 'cover':
             case 'cta':
               return [scene.image];
@@ -152,6 +154,25 @@ function stageMusic(job: Job, music: string, start: number) {
   );
 }
 
+/** Colors in the page of every `color` scene and stages the overlays, keyed by beat */
+async function stageColors(job: Job): Promise<Record<string, ColorLayer[]>> {
+  const layers: Record<string, ColorLayer[]> = {};
+  if (job.spec.template !== 'story-reel') return layers;
+  for (const [i, { scene }] of job.spec.beats.entries()) {
+    if (scene.kind !== 'color') continue;
+    const dir = `color/${job.id}/${i}`;
+    mkdirSync(join(stageDir, dir), { recursive: true });
+    const steps = await colorizePage(join(productsDir, job.productFolder, scene.image), scene.palette).catch((err: Error) =>
+      fail(`${job.id}: beat ${i + 1}, ${scene.image}: ${err.message}`),
+    );
+    layers[i] = steps.map(({ png, box }, n) => {
+      writeFileSync(join(stageDir, dir, `${n}.png`), png);
+      return { src: `${dir}/${n}.png`, box };
+    });
+  }
+  return layers;
+}
+
 async function renderVideo(serveUrl: string, id: string, inputProps: Record<string, unknown>, output: string, crf?: number) {
   const composition = await selectComposition({ serveUrl, id, inputProps });
   let lastPct = -1;
@@ -216,6 +237,7 @@ async function renderJob(serveUrl: string, job: Job): Promise<Record<string, unk
         sfx: hasSfx(),
         ...(job.timing && { timing: job.timing, voiceoverSrc: voiceoverPath(job.id) }),
         ...(spec.music && { musicSrc: musicPath(job.id) }),
+        colorLayers: colors.get(job.id),
       };
       // Busy line art at full HD comes out ~23 MB at Remotion's default; Instagram re-encodes anyway, and
       // every reel is committed to the repo, so trade a little quality for about half the size
@@ -240,6 +262,8 @@ if (!ids.length) fail(`nothing to render in ${queueDir}`);
 
 const jobs = ids.map(loadJob);
 stage(jobs);
+const colors = new Map<string, Record<string, ColorLayer[]>>();
+for (const job of jobs) colors.set(job.id, await stageColors(job));
 
 console.log(`Bundling templates for ${jobs.length} post(s)…`);
 await ensureBrowser();

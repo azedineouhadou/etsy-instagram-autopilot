@@ -1,0 +1,113 @@
+{
+  "template": "story-reel",
+  "backdrop": "mockups/mockup-02.jpg",
+  "cover": 0,
+  "hook": {
+    "text": "This coloring book only needs 1 marker",
+    "emphasis": [
+      "1",
+      "marker"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Can't pick colors? This coloring book only needs 1 marker.",
+      "scene": {
+        "kind": "color",
+        "image": "interior/page-09.png",
+        "palette": [
+          "#E8843C"
+        ],
+        "done": 0.35,
+        "to": [
+          0.5,
+          0.55,
+          1.12
+        ]
+      }
+    },
+    {
+      "say": "The black is already printed. You just fill the white.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/page-01.png",
+        "from": [
+          0.5,
+          0.5,
+          1
+        ],
+        "to": [
+          0.7,
+          0.65,
+          1.7
+        ]
+      },
+      "emphasis": [
+        "white"
+      ]
+    },
+    {
+      "say": "Pick blue, and it's a snowy night.",
+      "scene": {
+        "kind": "color",
+        "image": "interior/page-03.png",
+        "palette": [
+          "#6FA3D8"
+        ]
+      },
+      "emphasis": [
+        "blue"
+      ]
+    },
+    {
+      "say": "Pick orange, and the fire's on.",
+      "scene": {
+        "kind": "color",
+        "image": "interior/page-01.png",
+        "palette": [
+          "#E8843C"
+        ]
+      },
+      "emphasis": [
+        "orange"
+      ]
+    },
+    {
+      "say": "50 cozy winter pages, to print at home.",
+      "scene": {
+        "kind": "pages",
+        "images": [
+          "interior/page-07.png",
+          "interior/page-05.png",
+          "interior/page-10.png"
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "count",
+          "value": 50,
+          "label": "pages",
+          "on": "50"
+        }
+      ],
+      "emphasis": [
+        "cozy"
+      ]
+    },
+    {
+      "say": "It's in my bio. Which color would you pick?",
+      "scene": {
+        "kind": "cta",
+        "image": "interior/page-09.png",
+        "title": "Monochrome Winter Interiors",
+        "points": [
+          "50 pages",
+          "Just one color"
+        ]
+      },
+      "emphasis": [
+        "color"
+      ]
+    }
+  ]
+}

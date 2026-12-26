@@ -19,6 +19,7 @@
     "render:examples": "tsx src/cli/render.ts --root examples",
     "publish": "tsx src/cli/publish.ts",
     "publish:examples": "tsx src/cli/publish.ts --root examples",
+    "insights": "tsx src/cli/insights.ts",
     "ig:whoami": "tsx src/cli/whoami.ts",
     "ig:refresh-token": "tsx src/cli/refresh-token.ts",
     "studio": "remotion studio src/video/index.ts --public-dir=.cache/render-public"

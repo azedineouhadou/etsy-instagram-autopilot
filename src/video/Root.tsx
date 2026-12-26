@@ -43,6 +43,7 @@ const reelDefaults: PageFlipReelProps = {
 const storyDefaults: StoryReelProps = {
   productDir: SAMPLE_DIR,
   backdrop: 'interior/02.png',
+  hook: { text: 'Which dino gets colored first?', emphasis: ['first'] },
   voiced: false,
   musicStart: 0,
   beats: [

@@ -1,10 +1,10 @@
 import type { ReactNode } from 'react';
-import { AbsoluteFill, Easing, Img, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
-import type { StorySceneSpec } from '../../render/spec';
+import { AbsoluteFill, Easing, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import type { ColorLayer, StorySceneSpec } from '../../render/spec';
 import { Crayon, CtaPill, Headline, PaperCard, Pill } from '../components';
 import { theme } from '../theme';
 import { STAGE, TOP_SAFE } from './layout';
-import { contrastLanding, TYPE_FRAMES, TYPE_START } from './timeline';
+import { coloringProgress, contrastLanding, TYPE_FRAMES, TYPE_START } from './timeline';
 
 const { colors, fonts } = theme;
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
@@ -46,6 +46,53 @@ export const ZoomScene: React.FC<SceneProps<'zoom'> & { overlay?: (scale: number
         {overlay?.(s)}
       </div>
     </Stage>
+  );
+};
+
+/** The page gets colored in: each layer wipes across its own box while a crayon scribbles along the edge */
+export const ColorScene: React.FC<SceneProps<'color'> & { layers: ColorLayer[] }> = ({ layers, done, ...zoom }) => {
+  const frame = useCurrentFrame();
+  const progress = coloringProgress(frame, zoom.length, done) * layers.length;
+  const active = Math.min(layers.length - 1, Math.floor(progress));
+
+  return (
+    <ZoomScene
+      {...zoom}
+      kind="zoom"
+      overlay={(scale) => (
+        <div style={{ position: 'absolute', inset: 12 }}>
+          {layers.map((layer, i) => {
+            if (i > active) return null;
+            const { box } = layer;
+            const edge = (box.x + box.w * Math.min(1, progress - i)) * 100;
+            const wipe = progress - i >= 1 ? undefined : `linear-gradient(90deg, #000 ${edge}%, transparent ${edge + 3}%)`;
+            return (
+              <Img
+                key={i}
+                src={staticFile(layer.src)}
+                // Multiply keeps the printed lines black on top of the color
+                style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', mixBlendMode: 'multiply', maskImage: wipe, WebkitMaskImage: wipe }}
+              />
+            );
+          })}
+          {progress < layers.length && layers[active] && (
+            <div
+              style={{
+                position: 'absolute',
+                left: `${(layers[active].box.x + layers[active].box.w * (progress - active)) * 100}%`,
+                top: `${(layers[active].box.y + layers[active].box.h * (0.5 + 0.35 * Math.sin(frame * 0.9))) * 100}%`,
+                // The tip points down-left at the paper; divided by the zoom so it keeps its size
+                transform: `scale(${1 / scale}) scaleX(-1) translate(-92%, -78%)`,
+                transformOrigin: 'top left',
+                filter: 'drop-shadow(0 12px 14px rgba(0, 0, 0, 0.35))',
+              }}
+            >
+              <Crayon size={230} />
+            </div>
+          )}
+        </div>
+      )}
+    />
   );
 };
 

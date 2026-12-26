@@ -65,6 +65,15 @@ const focus = z.tuple([fraction, fraction, z.number().min(1).max(4)]);
 export const storySceneSpec = z.discriminatedUnion('kind', [
   // Slow push into a detail of one image (Ken Burns)
   z.object({ kind: z.literal('zoom'), image: productImage, from: focus.default([0.5, 0.5, 1]), to: focus.default([0.5, 0.5, 1.5]) }),
+  // A line-art page being colored in with `palette`, shape by shape. `done` = how much is already colored at the start
+  z.object({
+    kind: z.literal('color'),
+    image: productImage,
+    palette: z.array(z.string().regex(/^#[0-9a-f]{6}$/i, 'must be a hex color like #C8553D')).min(1).max(6),
+    done: z.number().min(0).max(0.9).default(0),
+    from: focus.default([0.5, 0.5, 1]),
+    to: focus.default([0.5, 0.5, 1.15]),
+  }),
   // 2–4 pages fanned out, landing one after another
   z.object({ kind: z.literal('pages'), images: z.array(productImage).min(2).max(4) }),
   // The book pops in and floats
@@ -112,9 +121,27 @@ export const beatSpec = z
     });
   });
 
+/** The on-screen hook: big text that is already there on the first frame, before the voice starts */
+export const hookSpec = z
+  .object({
+    text: line(CONTENT_RULES.hookMaxChars),
+    // Words from `text` drawn in the accent colour
+    emphasis: z.array(z.string().min(1)).max(2).default([]),
+  })
+  .superRefine((hook, ctx) => {
+    const words = captionWords(hook.text);
+    if (words.length > CONTENT_RULES.hookMaxWords) {
+      ctx.addIssue({ code: 'custom', path: ['text'], message: `${words.length} words: ${CONTENT_RULES.hookMaxWords} at most, it is read in about a second` });
+    }
+    for (const word of hook.emphasis) {
+      if (!words.map(normalWord).includes(normalWord(word))) ctx.addIssue({ code: 'custom', path: ['emphasis'], message: `"${word}" is not a word of text` });
+    }
+  });
+
 export const storyReelSpec = z
   .object({
     template: z.literal('story-reel'),
+    hook: hookSpec,
     // Shown blurred and darkened behind every beat, so each book brings its own mood
     backdrop: productImage,
     // Beat whose middle frame becomes the reel cover; defaults to the first cover scene
@@ -153,6 +180,7 @@ export type PageFlipReelProps = Omit<PageFlipReelSpec, 'template'> & WithProduct
 export type StoryReelSpec = z.infer<typeof storyReelSpec>;
 export type BeatSpec = z.infer<typeof beatSpec>;
 export type StorySceneSpec = z.infer<typeof storySceneSpec>;
+export type HookSpec = z.infer<typeof hookSpec>;
 export type StickerSpec = z.infer<typeof stickerWithCue>;
 
 /** A caption word with the moment it's spoken, in ms from the start of the reel */
@@ -160,5 +188,8 @@ export type TimedWord = { beat: number; text: string; startMs: number; endMs: nu
 /** Frames per beat plus the timed caption words; written to voiceover.json by `npm run voiceover` */
 export type StoryTiming = { beats: number[]; words: TimedWord[] };
 
+/** One step of a page being colored in: an overlay image and the box it fills (fractions of the page) */
+export type ColorLayer = { src: string; box: { x: number; y: number; w: number; h: number } };
+
 export type StoryReelProps = Omit<StoryReelSpec, 'template'> &
-  WithProduct & { voiceoverSrc?: string; timing?: StoryTiming; /** Staged copy of the track, loudness-matched and trimmed */ musicSrc?: string };
+  WithProduct & { voiceoverSrc?: string; timing?: StoryTiming; /** Staged copy of the track, loudness-matched and trimmed */ musicSrc?: string; /** Per beat: the overlays of its `color` scene, made at render time */ colorLayers?: Record<string, ColorLayer[]> };

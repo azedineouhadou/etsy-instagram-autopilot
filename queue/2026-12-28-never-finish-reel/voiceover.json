@@ -1,0 +1,301 @@
+{
+  "scriptHash": "d33c6c48f858d77b",
+  "beats": [
+    107,
+    104,
+    96,
+    85,
+    86,
+    118
+  ],
+  "words": [
+    {
+      "beat": 0,
+      "text": "This",
+      "startMs": 400,
+      "endMs": 920
+    },
+    {
+      "beat": 0,
+      "text": "is",
+      "startMs": 920,
+      "endMs": 1080
+    },
+    {
+      "beat": 0,
+      "text": "why",
+      "startMs": 1080,
+      "endMs": 1300
+    },
+    {
+      "beat": 0,
+      "text": "you",
+      "startMs": 1300,
+      "endMs": 1480
+    },
+    {
+      "beat": 0,
+      "text": "never",
+      "startMs": 1480,
+      "endMs": 1720
+    },
+    {
+      "beat": 0,
+      "text": "finish",
+      "startMs": 1720,
+      "endMs": 2080
+    },
+    {
+      "beat": 0,
+      "text": "a",
+      "startMs": 2080,
+      "endMs": 2260
+    },
+    {
+      "beat": 0,
+      "text": "coloring",
+      "startMs": 2260,
+      "endMs": 2620
+    },
+    {
+      "beat": 0,
+      "text": "page.",
+      "startMs": 2620,
+      "endMs": 3120
+    },
+    {
+      "beat": 1,
+      "text": "The",
+      "startMs": 4020,
+      "endMs": 4150
+    },
+    {
+      "beat": 1,
+      "text": "spaces",
+      "startMs": 4150,
+      "endMs": 4510
+    },
+    {
+      "beat": 1,
+      "text": "are",
+      "startMs": 4510,
+      "endMs": 4750
+    },
+    {
+      "beat": 1,
+      "text": "so",
+      "startMs": 4750,
+      "endMs": 4970
+    },
+    {
+      "beat": 1,
+      "text": "tiny,",
+      "startMs": 4970,
+      "endMs": 5390
+    },
+    {
+      "beat": 1,
+      "text": "your",
+      "startMs": 5530,
+      "endMs": 5630
+    },
+    {
+      "beat": 1,
+      "text": "hand",
+      "startMs": 5630,
+      "endMs": 5890
+    },
+    {
+      "beat": 1,
+      "text": "quits",
+      "startMs": 5890,
+      "endMs": 6210
+    },
+    {
+      "beat": 1,
+      "text": "first.",
+      "startMs": 6210,
+      "endMs": 6570
+    },
+    {
+      "beat": 2,
+      "text": "These",
+      "startMs": 7520,
+      "endMs": 7730
+    },
+    {
+      "beat": 2,
+      "text": "have",
+      "startMs": 7730,
+      "endMs": 7970
+    },
+    {
+      "beat": 2,
+      "text": "thick",
+      "startMs": 7970,
+      "endMs": 8230
+    },
+    {
+      "beat": 2,
+      "text": "lines",
+      "startMs": 8230,
+      "endMs": 8690
+    },
+    {
+      "beat": 2,
+      "text": "and",
+      "startMs": 8690,
+      "endMs": 8970
+    },
+    {
+      "beat": 2,
+      "text": "simple",
+      "startMs": 8970,
+      "endMs": 9370
+    },
+    {
+      "beat": 2,
+      "text": "scenes.",
+      "startMs": 9370,
+      "endMs": 9830
+    },
+    {
+      "beat": 3,
+      "text": "Pick",
+      "startMs": 10640,
+      "endMs": 10780
+    },
+    {
+      "beat": 3,
+      "text": "3",
+      "startMs": 10780,
+      "endMs": 11060
+    },
+    {
+      "beat": 3,
+      "text": "colors,",
+      "startMs": 11060,
+      "endMs": 11500
+    },
+    {
+      "beat": 3,
+      "text": "and",
+      "startMs": 11500,
+      "endMs": 11860
+    },
+    {
+      "beat": 3,
+      "text": "finish",
+      "startMs": 11860,
+      "endMs": 12200
+    },
+    {
+      "beat": 3,
+      "text": "it",
+      "startMs": 12200,
+      "endMs": 12380
+    },
+    {
+      "beat": 3,
+      "text": "tonight.",
+      "startMs": 12380,
+      "endMs": 12700
+    },
+    {
+      "beat": 4,
+      "text": "50",
+      "startMs": 13450,
+      "endMs": 13670
+    },
+    {
+      "beat": 4,
+      "text": "cozy",
+      "startMs": 13670,
+      "endMs": 14070
+    },
+    {
+      "beat": 4,
+      "text": "winter",
+      "startMs": 14070,
+      "endMs": 14370
+    },
+    {
+      "beat": 4,
+      "text": "pages,",
+      "startMs": 14370,
+      "endMs": 14830
+    },
+    {
+      "beat": 4,
+      "text": "ready",
+      "startMs": 14830,
+      "endMs": 15110
+    },
+    {
+      "beat": 4,
+      "text": "to",
+      "startMs": 15110,
+      "endMs": 15290
+    },
+    {
+      "beat": 4,
+      "text": "print.",
+      "startMs": 15290,
+      "endMs": 15570
+    },
+    {
+      "beat": 5,
+      "text": "It's",
+      "startMs": 16320,
+      "endMs": 16500
+    },
+    {
+      "beat": 5,
+      "text": "in",
+      "startMs": 16500,
+      "endMs": 16620
+    },
+    {
+      "beat": 5,
+      "text": "my",
+      "startMs": 16620,
+      "endMs": 16800
+    },
+    {
+      "beat": 5,
+      "text": "bio.",
+      "startMs": 16800,
+      "endMs": 17180
+    },
+    {
+      "beat": 5,
+      "text": "Which",
+      "startMs": 17680,
+      "endMs": 17880
+    },
+    {
+      "beat": 5,
+      "text": "would",
+      "startMs": 17880,
+      "endMs": 18060
+    },
+    {
+      "beat": 5,
+      "text": "you",
+      "startMs": 18060,
+      "endMs": 18200
+    },
+    {
+      "beat": 5,
+      "text": "finish",
+      "startMs": 18200,
+      "endMs": 18520
+    },
+    {
+      "beat": 5,
+      "text": "first?",
+      "startMs": 18520,
+      "endMs": 18860
+    }
+  ]
+}

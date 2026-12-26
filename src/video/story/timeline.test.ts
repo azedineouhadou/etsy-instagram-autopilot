@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
+import { CONTENT_RULES } from '../../schemas/content-rules.js';
 import { storyReelSpec, type BeatSpec } from '../../render/spec.js';
 import { beatStarts, coverFrame, MUSIC_LEVELS, musicVolumes, OVERLAP, sfxCues, silentTiming, stickerFrame } from './timeline.js';
 
@@ -67,6 +68,7 @@ describe('coverFrame', () => {
 describe('storyReelSpec', () => {
   const base = {
     template: 'story-reel',
+    hook: { text: 'Why you never finish a coloring page', emphasis: ['never'] },
     backdrop: 'interior/01.png',
     beats: [1, 2, 3, 4].map(() => ({ say: 'Pick your monster', scene: { kind: 'cover', image: 'mockups/01.png' } })),
   };
@@ -75,6 +77,19 @@ describe('storyReelSpec', () => {
     const spec = storyReelSpec.parse(base);
     assert.equal(spec.voiced, true);
     assert.deepEqual(spec.beats[0]!.stickers, []);
+  });
+
+  it('keeps the on-screen hook short enough to read in a second', () => {
+    const hook = { text: 'One two three four five six seven eight nine' };
+    assert.equal(storyReelSpec.safeParse({ ...base, hook }).success, false);
+    assert.equal(storyReelSpec.safeParse({ ...base, hook: undefined }).success, false);
+  });
+
+  it('knows a coloring hook from one that could sell anything', () => {
+    for (const text of ['Why you never finish a coloring page', 'This book needs 1 marker', 'Can you find all 20? Word search time']) {
+      assert.ok(CONTENT_RULES.hookNiche.test(text), text);
+    }
+    for (const text of ['You own 60 markers. You use 4.', 'Stop scrolling.', 'Facebook taught me this']) assert.ok(!CONTENT_RULES.hookNiche.test(text), text);
   });
 
   it('rejects emphasis and cue words that are not in the line', () => {

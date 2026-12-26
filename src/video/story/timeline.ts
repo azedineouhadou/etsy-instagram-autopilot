@@ -49,6 +49,10 @@ export function stickerFrame(sticker: StickerSpec, index: number, beatIndex: num
 /** Frame (inside the beat) at which the contrast scene's second card lands */
 export const contrastLanding = (length: number) => Math.round(length * 0.45);
 
+/** How much of a `color` scene's page is colored at a frame: moving from the first frame, finished just before the cut */
+export const coloringProgress = (frame: number, length: number, done: number): number =>
+  Math.min(1, done + (1 - done) * Math.max(0, frame / Math.max(1, length - OVERLAP)));
+
 /** Frames after a checks sticker lands at which each item ticks */
 export const checkTick = (item: number) => 8 + item * 12;
 

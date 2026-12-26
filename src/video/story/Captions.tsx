@@ -34,7 +34,8 @@ export const Captions: React.FC<{ words: TimedWord[]; beats: BeatSpec[] }> = ({ 
   }, [words, beats]);
 
   const page = pages.find((p) => p.startMs <= ms && ms < p.endMs);
-  if (!page) return null;
+  // The first beat has the hook card instead: two texts at once and neither gets read
+  if (!page || page.beat === 0) return null;
   const emphasis = new Set(beats[page.beat]?.emphasis.map(normalWord));
   const enter = spring({ frame: frame - Math.round((page.startMs / 1000) * fps), fps, config: { damping: 14, stiffness: 220 } });
 

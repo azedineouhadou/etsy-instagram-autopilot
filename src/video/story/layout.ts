@@ -6,5 +6,8 @@ export const STAGE = { top: 0, height: 1250 } as const;
 export const TOP_SAFE = 150;
 /** Instagram draws the caption, username and buttons over the bottom of a reel (same estimate as PageFlipReel) */
 export const SAFE_BOTTOM = 380;
+/** The opening hook card; the first beat's scene moves down by SCENE_SHIFT to make room, into the caption area */
+export const HOOK = { top: 200, height: 300 } as const;
+export const SCENE_SHIFT = 340;
 /** Captions sit between the stage and the safe bottom */
 export const CAPTIONS = { top: 1275, bottom: 1920 - SAFE_BOTTOM } as const;
