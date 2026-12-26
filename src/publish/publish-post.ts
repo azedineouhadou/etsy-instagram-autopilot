@@ -26,6 +26,17 @@ export function selectDue(posts: Post[], now: Date, max: number): Post[] {
     .slice(0, max);
 }
 
+/**
+ * How long to wait so the next approved post goes out on time. 0 when a post is already due
+ * (publish it now) or when the next one is further away than `maxWaitMs`.
+ */
+export function msUntilNextPost(posts: Post[], now: Date, maxWaitMs: number): number {
+  const waits = posts.filter((p) => p.approved).map((p) => Date.parse(p.scheduledAt) - now.getTime());
+  if (!waits.length) return 0;
+  const next = Math.min(...waits);
+  return next > 0 && next <= maxWaitMs ? next : 0;
+}
+
 export async function publishPost(post: Post, deps: PublishDeps): Promise<PublishResult> {
   const { api } = deps;
   let state: InstagramState = { ...post.instagram };
