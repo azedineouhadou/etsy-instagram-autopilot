@@ -17,6 +17,7 @@
     "voiceover": "tsx src/cli/voiceover.ts",
     "render": "tsx src/cli/render.ts",
     "render:examples": "tsx src/cli/render.ts --root examples",
+    "publish:wait": "tsx src/cli/wait.ts",
     "publish": "tsx src/cli/publish.ts",
     "publish:examples": "tsx src/cli/publish.ts --root examples",
     "insights": "tsx src/cli/insights.ts",

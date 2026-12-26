@@ -2,8 +2,9 @@ name: Publish due posts
 
 on:
   schedule:
-    # Hourly at :17 — the top of the hour is when GitHub's scheduler is busiest and delays runs
-    - cron: '17 * * * *'
+    # GitHub skips most scheduled starts (hourly gave one every 4–8 hours), so ask often and let
+    # a run that starts early wait for the next post. Off the top of the hour, its busiest time.
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -15,17 +16,49 @@ on:
 permissions:
   contents: write
 
-# Two overlapping runs could both publish a post before either records it
-concurrency:
-  group: publish
-  cancel-in-progress: false
-
 jobs:
-  publish:
+  # Its own job, so a manual run is never stuck behind a run that is waiting
+  wait:
+    if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 350
+    permissions:
+      contents: read
+    # One waiting run is enough; the next one queues behind it
+    concurrency:
+      group: publish-wait
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Wait for the next post
+        run: npm run publish:wait
+
+  publish:
+    needs: wait
+    # Also runs when the wait was skipped (manual run) or failed: late is better than never
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # Two overlapping runs could both publish a post before either records it
+    concurrency:
+      group: publish
+      cancel-in-progress: false
+    steps:
+      # The branch as it is now, not as it was when the run started: a post published or put on
+      # hold during the wait must not go out
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-node@v7
         with:

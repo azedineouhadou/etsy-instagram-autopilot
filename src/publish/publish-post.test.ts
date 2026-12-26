@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 import type { Post } from '../schemas/post.js';
 import { InstagramApiError, type ContainerStatus, type InstagramApi } from './instagram.js';
-import { publishPost, selectDue, type InstagramState, type PublishDeps } from './publish-post.js';
+import { msUntilNextPost, publishPost, selectDue, type InstagramState, type PublishDeps } from './publish-post.js';
 
 const NOW = new Date('2026-11-10T12:00:00Z');
 
@@ -204,5 +204,32 @@ describe('publishPost — flaky network', () => {
     };
     await assert.rejects(publishPost(post(), deps(api)), /Invalid parameter/);
     assert.ok(!api.calls.some((c) => c.startsWith('publish')));
+  });
+});
+
+describe('msUntilNextPost', () => {
+  const HOUR = 3_600_000;
+  const at = (hours: number, overrides: Partial<Post> = {}) =>
+    post({ scheduledAt: new Date(NOW.getTime() + hours * HOUR).toISOString(), ...overrides });
+
+  it('waits for the earliest post inside the window', () => {
+    assert.equal(msUntilNextPost([at(5), at(3)], NOW, 5.5 * HOUR), 3 * HOUR);
+  });
+
+  it('does not wait when the next post is beyond the window', () => {
+    assert.equal(msUntilNextPost([at(6)], NOW, 5.5 * HOUR), 0);
+  });
+
+  it('does not wait when a post is already due, so it goes out now', () => {
+    assert.equal(msUntilNextPost([at(-1), at(2)], NOW, 5.5 * HOUR), 0);
+  });
+
+  it('ignores posts on hold', () => {
+    assert.equal(msUntilNextPost([at(2, { approved: false })], NOW, 5.5 * HOUR), 0);
+    assert.equal(msUntilNextPost([at(-1, { approved: false }), at(2)], NOW, 5.5 * HOUR), 2 * HOUR);
+  });
+
+  it('does not wait on an empty queue', () => {
+    assert.equal(msUntilNextPost([], NOW, 5.5 * HOUR), 0);
   });
 });

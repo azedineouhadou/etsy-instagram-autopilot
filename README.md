@@ -14,7 +14,7 @@ shop through "Link in bio".
                              validates everything         ▼
  review & merge the PR ◀─────────────────────────── PR with the week's posts
                                                           │
-                              hourly job publishes each post at its time,
+                              a job publishes each post at its time,
                               moves it to published/ and commits the result
 ```
 
@@ -115,8 +115,9 @@ queue/<YYYY-MM-DD>-<name>/
 
 - **Times are US Eastern** with the offset for that date: `-04:00` until
   1 Nov 2026, `-05:00` after (US daylight saving). Example:
-  `2026-11-02T18:00:00-05:00`. Posts go out at the first hourly run after their
-  time (about :17, sometimes later).
+  `2026-11-02T18:00:00-05:00`. GitHub starts the publisher a few times a day, at
+  irregular hours; a run that starts up to 5.5 hours early waits for the post's
+  time. If none started in that window, the post goes out at the next run.
 - **Captions:** 2,200 characters max with hashtags, **at most 5 hashtags**.
 - **Rotation:** the validator warns when a book appears less than 3 days apart
   or more than twice in 7 days.
