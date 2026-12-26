@@ -1,0 +1,307 @@
+{
+  "scriptHash": "8a4817aa86f9381b",
+  "beats": [
+    116,
+    75,
+    89,
+    101,
+    102,
+    134
+  ],
+  "words": [
+    {
+      "beat": 0,
+      "text": "Are",
+      "startMs": 400,
+      "endMs": 560
+    },
+    {
+      "beat": 0,
+      "text": "your",
+      "startMs": 560,
+      "endMs": 720
+    },
+    {
+      "beat": 0,
+      "text": "coloring",
+      "startMs": 720,
+      "endMs": 1100
+    },
+    {
+      "beat": 0,
+      "text": "pages",
+      "startMs": 1100,
+      "endMs": 1580
+    },
+    {
+      "beat": 0,
+      "text": "too",
+      "startMs": 1580,
+      "endMs": 1840
+    },
+    {
+      "beat": 0,
+      "text": "easy?",
+      "startMs": 1840,
+      "endMs": 2240
+    },
+    {
+      "beat": 0,
+      "text": "Try",
+      "startMs": 2710,
+      "endMs": 2940
+    },
+    {
+      "beat": 0,
+      "text": "this",
+      "startMs": 2940,
+      "endMs": 3240
+    },
+    {
+      "beat": 0,
+      "text": "one.",
+      "startMs": 3240,
+      "endMs": 3520
+    },
+    {
+      "beat": 1,
+      "text": "There's",
+      "startMs": 4240,
+      "endMs": 4430
+    },
+    {
+      "beat": 1,
+      "text": "a",
+      "startMs": 4430,
+      "endMs": 4530
+    },
+    {
+      "beat": 1,
+      "text": "whole",
+      "startMs": 4530,
+      "endMs": 4730
+    },
+    {
+      "beat": 1,
+      "text": "village",
+      "startMs": 4730,
+      "endMs": 5090
+    },
+    {
+      "beat": 1,
+      "text": "inside",
+      "startMs": 5090,
+      "endMs": 5410
+    },
+    {
+      "beat": 1,
+      "text": "this",
+      "startMs": 5410,
+      "endMs": 5730
+    },
+    {
+      "beat": 1,
+      "text": "jar.",
+      "startMs": 5730,
+      "endMs": 6050
+    },
+    {
+      "beat": 2,
+      "text": "Every",
+      "startMs": 6650,
+      "endMs": 6870
+    },
+    {
+      "beat": 2,
+      "text": "roof,",
+      "startMs": 6870,
+      "endMs": 7210
+    },
+    {
+      "beat": 2,
+      "text": "every",
+      "startMs": 7350,
+      "endMs": 7530
+    },
+    {
+      "beat": 2,
+      "text": "tree,",
+      "startMs": 7530,
+      "endMs": 7830
+    },
+    {
+      "beat": 2,
+      "text": "every",
+      "startMs": 8050,
+      "endMs": 8210
+    },
+    {
+      "beat": 2,
+      "text": "tiny",
+      "startMs": 8210,
+      "endMs": 8550
+    },
+    {
+      "beat": 2,
+      "text": "window.",
+      "startMs": 8550,
+      "endMs": 8970
+    },
+    {
+      "beat": 3,
+      "text": "Start",
+      "startMs": 9690,
+      "endMs": 9870
+    },
+    {
+      "beat": 3,
+      "text": "with",
+      "startMs": 9870,
+      "endMs": 10050
+    },
+    {
+      "beat": 3,
+      "text": "one",
+      "startMs": 10050,
+      "endMs": 10310
+    },
+    {
+      "beat": 3,
+      "text": "corner.",
+      "startMs": 10310,
+      "endMs": 10710
+    },
+    {
+      "beat": 3,
+      "text": "Leave",
+      "startMs": 11190,
+      "endMs": 11310
+    },
+    {
+      "beat": 3,
+      "text": "the",
+      "startMs": 11310,
+      "endMs": 11470
+    },
+    {
+      "beat": 3,
+      "text": "rest",
+      "startMs": 11470,
+      "endMs": 11730
+    },
+    {
+      "beat": 3,
+      "text": "for",
+      "startMs": 11730,
+      "endMs": 11930
+    },
+    {
+      "beat": 3,
+      "text": "tomorrow.",
+      "startMs": 11930,
+      "endMs": 12350
+    },
+    {
+      "beat": 4,
+      "text": "100",
+      "startMs": 13030,
+      "endMs": 13470
+    },
+    {
+      "beat": 4,
+      "text": "vintage",
+      "startMs": 13470,
+      "endMs": 14010
+    },
+    {
+      "beat": 4,
+      "text": "winter",
+      "startMs": 14010,
+      "endMs": 14290
+    },
+    {
+      "beat": 4,
+      "text": "pages",
+      "startMs": 14290,
+      "endMs": 14730
+    },
+    {
+      "beat": 4,
+      "text": "for",
+      "startMs": 14730,
+      "endMs": 14970
+    },
+    {
+      "beat": 4,
+      "text": "the",
+      "startMs": 14970,
+      "endMs": 15110
+    },
+    {
+      "beat": 4,
+      "text": "long",
+      "startMs": 15110,
+      "endMs": 15470
+    },
+    {
+      "beat": 4,
+      "text": "nights.",
+      "startMs": 15470,
+      "endMs": 15760
+    },
+    {
+      "beat": 5,
+      "text": "It's",
+      "startMs": 16430,
+      "endMs": 16510
+    },
+    {
+      "beat": 5,
+      "text": "in",
+      "startMs": 16510,
+      "endMs": 16610
+    },
+    {
+      "beat": 5,
+      "text": "my",
+      "startMs": 16610,
+      "endMs": 16790
+    },
+    {
+      "beat": 5,
+      "text": "bio.",
+      "startMs": 16790,
+      "endMs": 17170
+    },
+    {
+      "beat": 5,
+      "text": "Jar,",
+      "startMs": 17820,
+      "endMs": 18050
+    },
+    {
+      "beat": 5,
+      "text": "globe",
+      "startMs": 18250,
+      "endMs": 18530
+    },
+    {
+      "beat": 5,
+      "text": "or",
+      "startMs": 18670,
+      "endMs": 18730
+    },
+    {
+      "beat": 5,
+      "text": "snowman",
+      "startMs": 18730,
+      "endMs": 19270
+    },
+    {
+      "beat": 5,
+      "text": "first?",
+      "startMs": 19270,
+      "endMs": 19570
+    }
+  ]
+}

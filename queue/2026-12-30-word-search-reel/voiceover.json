@@ -1,0 +1,343 @@
+{
+  "scriptHash": "e9d1b5e0678d4f9e",
+  "beats": [
+    99,
+    107,
+    95,
+    114,
+    120,
+    130
+  ],
+  "words": [
+    {
+      "beat": 0,
+      "text": "Can",
+      "startMs": 400,
+      "endMs": 580
+    },
+    {
+      "beat": 0,
+      "text": "you",
+      "startMs": 580,
+      "endMs": 740
+    },
+    {
+      "beat": 0,
+      "text": "find",
+      "startMs": 740,
+      "endMs": 1060
+    },
+    {
+      "beat": 0,
+      "text": "laughter",
+      "startMs": 1060,
+      "endMs": 1420
+    },
+    {
+      "beat": 0,
+      "text": "in",
+      "startMs": 1420,
+      "endMs": 1680
+    },
+    {
+      "beat": 0,
+      "text": "this",
+      "startMs": 1680,
+      "endMs": 1860
+    },
+    {
+      "beat": 0,
+      "text": "word",
+      "startMs": 1860,
+      "endMs": 2120
+    },
+    {
+      "beat": 0,
+      "text": "search",
+      "startMs": 2120,
+      "endMs": 2480
+    },
+    {
+      "beat": 0,
+      "text": "puzzle?",
+      "startMs": 2480,
+      "endMs": 2900
+    },
+    {
+      "beat": 1,
+      "text": "Shared",
+      "startMs": 3710,
+      "endMs": 4080
+    },
+    {
+      "beat": 1,
+      "text": "meals",
+      "startMs": 4080,
+      "endMs": 4420
+    },
+    {
+      "beat": 1,
+      "text": "is",
+      "startMs": 4420,
+      "endMs": 4660
+    },
+    {
+      "beat": 1,
+      "text": "the",
+      "startMs": 4660,
+      "endMs": 4820
+    },
+    {
+      "beat": 1,
+      "text": "easy",
+      "startMs": 4820,
+      "endMs": 5160
+    },
+    {
+      "beat": 1,
+      "text": "one.",
+      "startMs": 5160,
+      "endMs": 5540
+    },
+    {
+      "beat": 1,
+      "text": "Top",
+      "startMs": 5960,
+      "endMs": 6190
+    },
+    {
+      "beat": 1,
+      "text": "row.",
+      "startMs": 6190,
+      "endMs": 6550
+    },
+    {
+      "beat": 2,
+      "text": "The",
+      "startMs": 7170,
+      "endMs": 7340
+    },
+    {
+      "beat": 2,
+      "text": "letters",
+      "startMs": 7340,
+      "endMs": 7640
+    },
+    {
+      "beat": 2,
+      "text": "are",
+      "startMs": 7640,
+      "endMs": 7840
+    },
+    {
+      "beat": 2,
+      "text": "big",
+      "startMs": 7840,
+      "endMs": 8060
+    },
+    {
+      "beat": 2,
+      "text": "and",
+      "startMs": 8060,
+      "endMs": 8180
+    },
+    {
+      "beat": 2,
+      "text": "clear,",
+      "startMs": 8180,
+      "endMs": 8500
+    },
+    {
+      "beat": 2,
+      "text": "so",
+      "startMs": 8500,
+      "endMs": 8740
+    },
+    {
+      "beat": 2,
+      "text": "nobody's",
+      "startMs": 8740,
+      "endMs": 9280
+    },
+    {
+      "beat": 2,
+      "text": "squinting.",
+      "startMs": 9280,
+      "endMs": 9740
+    },
+    {
+      "beat": 3,
+      "text": "There",
+      "startMs": 10320,
+      "endMs": 10520
+    },
+    {
+      "beat": 3,
+      "text": "it",
+      "startMs": 10520,
+      "endMs": 10660
+    },
+    {
+      "beat": 3,
+      "text": "is.",
+      "startMs": 10660,
+      "endMs": 11040
+    },
+    {
+      "beat": 3,
+      "text": "Laughter,",
+      "startMs": 11540,
+      "endMs": 11920
+    },
+    {
+      "beat": 3,
+      "text": "third",
+      "startMs": 12200,
+      "endMs": 12420
+    },
+    {
+      "beat": 3,
+      "text": "row",
+      "startMs": 12420,
+      "endMs": 12720
+    },
+    {
+      "beat": 3,
+      "text": "from",
+      "startMs": 12720,
+      "endMs": 12980
+    },
+    {
+      "beat": 3,
+      "text": "the",
+      "startMs": 12980,
+      "endMs": 13120
+    },
+    {
+      "beat": 3,
+      "text": "bottom.",
+      "startMs": 13120,
+      "endMs": 13500
+    },
+    {
+      "beat": 4,
+      "text": "100",
+      "startMs": 14170,
+      "endMs": 14590
+    },
+    {
+      "beat": 4,
+      "text": "puzzles,",
+      "startMs": 14590,
+      "endMs": 15190
+    },
+    {
+      "beat": 4,
+      "text": "and",
+      "startMs": 15190,
+      "endMs": 15630
+    },
+    {
+      "beat": 4,
+      "text": "all",
+      "startMs": 15630,
+      "endMs": 15850
+    },
+    {
+      "beat": 4,
+      "text": "the",
+      "startMs": 15850,
+      "endMs": 16030
+    },
+    {
+      "beat": 4,
+      "text": "solutions",
+      "startMs": 16030,
+      "endMs": 16530
+    },
+    {
+      "beat": 4,
+      "text": "are",
+      "startMs": 16530,
+      "endMs": 16830
+    },
+    {
+      "beat": 4,
+      "text": "in",
+      "startMs": 16830,
+      "endMs": 17030
+    },
+    {
+      "beat": 4,
+      "text": "there",
+      "startMs": 17030,
+      "endMs": 17230
+    },
+    {
+      "beat": 4,
+      "text": "too.",
+      "startMs": 17230,
+      "endMs": 17510
+    },
+    {
+      "beat": 5,
+      "text": "It's",
+      "startMs": 18170,
+      "endMs": 18370
+    },
+    {
+      "beat": 5,
+      "text": "in",
+      "startMs": 18370,
+      "endMs": 18510
+    },
+    {
+      "beat": 5,
+      "text": "my",
+      "startMs": 18510,
+      "endMs": 18710
+    },
+    {
+      "beat": 5,
+      "text": "bio.",
+      "startMs": 18710,
+      "endMs": 19130
+    },
+    {
+      "beat": 5,
+      "text": "Send",
+      "startMs": 19640,
+      "endMs": 19850
+    },
+    {
+      "beat": 5,
+      "text": "it",
+      "startMs": 19850,
+      "endMs": 19990
+    },
+    {
+      "beat": 5,
+      "text": "to",
+      "startMs": 19990,
+      "endMs": 20170
+    },
+    {
+      "beat": 5,
+      "text": "your",
+      "startMs": 20170,
+      "endMs": 20330
+    },
+    {
+      "beat": 5,
+      "text": "puzzle",
+      "startMs": 20330,
+      "endMs": 20690
+    },
+    {
+      "beat": 5,
+      "text": "person.",
+      "startMs": 20690,
+      "endMs": 21150
+    }
+  ]
+}

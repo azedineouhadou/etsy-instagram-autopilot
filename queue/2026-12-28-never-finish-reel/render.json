@@ -1,0 +1,119 @@
+{
+  "template": "story-reel",
+  "backdrop": "mockups/1 (1).jpg",
+  "cover": 0,
+  "hook": {
+    "text": "Why you never finish a coloring page",
+    "emphasis": [
+      "never",
+      "finish"
+    ]
+  },
+  "beats": [
+    {
+      "say": "This is why you never finish a coloring page.",
+      "scene": {
+        "kind": "color",
+        "image": "interior/Coloring_Page_1.png",
+        "palette": [
+          "#C8553D",
+          "#F2D7A6",
+          "#7A9E7E",
+          "#5B7DB1"
+        ],
+        "done": 0.35,
+        "to": [
+          0.5,
+          0.5,
+          1.12
+        ]
+      }
+    },
+    {
+      "say": "The spaces are so tiny, your hand quits first.",
+      "scene": {
+        "kind": "contrast",
+        "before": "Tiny, fiddly spaces",
+        "after": "Thick, clean outlines"
+      },
+      "emphasis": [
+        "tiny"
+      ]
+    },
+    {
+      "say": "These have thick lines and simple scenes.",
+      "scene": {
+        "kind": "color",
+        "image": "interior/Coloring_Page_7.png",
+        "palette": [
+          "#B5522F",
+          "#F1D9AE",
+          "#6F8F72",
+          "#8A5A44"
+        ]
+      },
+      "emphasis": [
+        "thick",
+        "simple"
+      ]
+    },
+    {
+      "say": "Pick 3 colors, and finish it tonight.",
+      "scene": {
+        "kind": "color",
+        "image": "interior/Coloring_Page_5.png",
+        "palette": [
+          "#E39A4F",
+          "#A8433A",
+          "#F1DDB5"
+        ],
+        "done": 0.2,
+        "to": [
+          0.5,
+          0.55,
+          1.2
+        ]
+      },
+      "emphasis": [
+        "finish"
+      ]
+    },
+    {
+      "say": "50 cozy winter pages, ready to print.",
+      "scene": {
+        "kind": "pages",
+        "images": [
+          "interior/Coloring_Page_10.png",
+          "interior/Coloring_Page_3.png",
+          "interior/Coloring_Page_4.png"
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "count",
+          "value": 50,
+          "label": "pages",
+          "on": "50"
+        }
+      ],
+      "emphasis": [
+        "print"
+      ]
+    },
+    {
+      "say": "It's in my bio. Which would you finish first?",
+      "scene": {
+        "kind": "cta",
+        "image": "interior/Coloring_Page_1.png",
+        "title": "Bold & Easy Winter Pages",
+        "points": [
+          "50 pages",
+          "Instant download"
+        ]
+      },
+      "emphasis": [
+        "first"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "template": "story-reel",
+  "backdrop": "interior/3-01.jpg",
+  "cover": 0,
+  "hook": {
+    "text": "Coloring pages too easy? Try this one.",
+    "emphasis": [
+      "too",
+      "easy"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Are your coloring pages too easy? Try this one.",
+      "scene": {
+        "kind": "color",
+        "image": "interior/9-01.jpg",
+        "palette": [
+          "#2F5D8A",
+          "#C8553D",
+          "#F2D7A6",
+          "#5E8C6A",
+          "#8A5A44"
+        ],
+        "done": 0.35,
+        "to": [
+          0.5,
+          0.5,
+          1.12
+        ]
+      }
+    },
+    {
+      "say": "There's a whole village inside this jar.",
+      "scene": {
+        "kind": "color",
+        "image": "interior/9-01.jpg",
+        "palette": [
+          "#2F5D8A",
+          "#C8553D",
+          "#F2D7A6",
+          "#5E8C6A",
+          "#8A5A44"
+        ],
+        "done": 0.75,
+        "from": [
+          0.5,
+          0.5,
+          1.12
+        ],
+        "to": [
+          0.5,
+          0.62,
+          2
+        ]
+      },
+      "emphasis": [
+        "village"
+      ]
+    },
+    {
+      "say": "Every roof, every tree, every tiny window.",
+      "scene": {
+        "kind": "zoom",
+        "image": "interior/10-01.jpg",
+        "from": [
+          0.5,
+          0.4,
+          1.1
+        ],
+        "to": [
+          0.5,
+          0.45,
+          1.9
+        ]
+      },
+      "emphasis": [
+        "tiny"
+      ]
+    },
+    {
+      "say": "Start with one corner. Leave the rest for tomorrow.",
+      "scene": {
+        "kind": "color",
+        "image": "interior/4-01.jpg",
+        "palette": [
+          "#2F5D8A",
+          "#C8553D",
+          "#F2D7A6",
+          "#5E8C6A",
+          "#8A5A44"
+        ]
+      },
+      "emphasis": [
+        "one",
+        "corner"
+      ]
+    },
+    {
+      "say": "100 vintage winter pages for the long nights.",
+      "scene": {
+        "kind": "pages",
+        "images": [
+          "interior/8-01.jpg",
+          "interior/2-01.jpg",
+          "interior/7-01.jpg"
+        ]
+      },
+      "stickers": [
+        {
+          "kind": "count",
+          "value": 100,
+          "label": "pages",
+          "on": "100"
+        }
+      ],
+      "emphasis": [
+        "long"
+      ]
+    },
+    {
+      "say": "It's in my bio. Jar, globe or snowman first?",
+      "scene": {
+        "kind": "cta",
+        "image": "interior/4-01.jpg",
+        "title": "Vintage Winter Coloring Pages",
+        "points": [
+          "100 pages",
+          "Instant download"
+        ]
+      },
+      "emphasis": [
+        "first"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "scriptHash": "d830b04a677bc39a",
+  "beats": [
+    140,
+    117,
+    77,
+    70,
+    93,
+    114
+  ],
+  "words": [
+    {
+      "beat": 0,
+      "text": "Can't",
+      "startMs": 400,
+      "endMs": 700
+    },
+    {
+      "beat": 0,
+      "text": "pick",
+      "startMs": 700,
+      "endMs": 900
+    },
+    {
+      "beat": 0,
+      "text": "colors?",
+      "startMs": 900,
+      "endMs": 1400
+    },
+    {
+      "beat": 0,
+      "text": "This",
+      "startMs": 2030,
+      "endMs": 2160
+    },
+    {
+      "beat": 0,
+      "text": "coloring",
+      "startMs": 2160,
+      "endMs": 2520
+    },
+    {
+      "beat": 0,
+      "text": "book",
+      "startMs": 2520,
+      "endMs": 2820
+    },
+    {
+      "beat": 0,
+      "text": "only",
+      "startMs": 2820,
+      "endMs": 3200
+    },
+    {
+      "beat": 0,
+      "text": "needs",
+      "startMs": 3200,
+      "endMs": 3520
+    },
+    {
+      "beat": 0,
+      "text": "1",
+      "startMs": 3520,
+      "endMs": 3820
+    },
+    {
+      "beat": 0,
+      "text": "marker.",
+      "startMs": 3820,
+      "endMs": 4300
+    },
+    {
+      "beat": 1,
+      "text": "The",
+      "startMs": 5050,
+      "endMs": 5140
+    },
+    {
+      "beat": 1,
+      "text": "black",
+      "startMs": 5140,
+      "endMs": 5460
+    },
+    {
+      "beat": 1,
+      "text": "is",
+      "startMs": 5460,
+      "endMs": 5720
+    },
+    {
+      "beat": 1,
+      "text": "already",
+      "startMs": 5720,
+      "endMs": 6160
+    },
+    {
+      "beat": 1,
+      "text": "printed.",
+      "startMs": 6160,
+      "endMs": 6600
+    },
+    {
+      "beat": 1,
+      "text": "You",
+      "startMs": 7110,
+      "endMs": 7190
+    },
+    {
+      "beat": 1,
+      "text": "just",
+      "startMs": 7190,
+      "endMs": 7450
+    },
+    {
+      "beat": 1,
+      "text": "fill",
+      "startMs": 7450,
+      "endMs": 7710
+    },
+    {
+      "beat": 1,
+      "text": "the",
+      "startMs": 7710,
+      "endMs": 7870
+    },
+    {
+      "beat": 1,
+      "text": "white.",
+      "startMs": 7870,
+      "endMs": 8230
+    },
+    {
+      "beat": 2,
+      "text": "Pick",
+      "startMs": 8890,
+      "endMs": 9050
+    },
+    {
+      "beat": 2,
+      "text": "blue,",
+      "startMs": 9050,
+      "endMs": 9450
+    },
+    {
+      "beat": 2,
+      "text": "and",
+      "startMs": 9450,
+      "endMs": 9750
+    },
+    {
+      "beat": 2,
+      "text": "it's",
+      "startMs": 9750,
+      "endMs": 9970
+    },
+    {
+      "beat": 2,
+      "text": "a",
+      "startMs": 9970,
+      "endMs": 10050
+    },
+    {
+      "beat": 2,
+      "text": "snowy",
+      "startMs": 10050,
+      "endMs": 10550
+    },
+    {
+      "beat": 2,
+      "text": "night.",
+      "startMs": 10550,
+      "endMs": 10830
+    },
+    {
+      "beat": 3,
+      "text": "Pick",
+      "startMs": 11440,
+      "endMs": 11590
+    },
+    {
+      "beat": 3,
+      "text": "orange,",
+      "startMs": 11590,
+      "endMs": 12090
+    },
+    {
+      "beat": 3,
+      "text": "and",
+      "startMs": 12090,
+      "endMs": 12330
+    },
+    {
+      "beat": 3,
+      "text": "the",
+      "startMs": 12330,
+      "endMs": 12450
+    },
+    {
+      "beat": 3,
+      "text": "fire's",
+      "startMs": 12450,
+      "endMs": 12910
+    },
+    {
+      "beat": 3,
+      "text": "on.",
+      "startMs": 12910,
+      "endMs": 13170
+    },
+    {
+      "beat": 4,
+      "text": "50",
+      "startMs": 13740,
+      "endMs": 13960
+    },
+    {
+      "beat": 4,
+      "text": "cozy",
+      "startMs": 13960,
+      "endMs": 14440
+    },
+    {
+      "beat": 4,
+      "text": "winter",
+      "startMs": 14440,
+      "endMs": 14780
+    },
+    {
+      "beat": 4,
+      "text": "pages,",
+      "startMs": 14780,
+      "endMs": 15220
+    },
+    {
+      "beat": 4,
+      "text": "to",
+      "startMs": 15220,
+      "endMs": 15460
+    },
+    {
+      "beat": 4,
+      "text": "print",
+      "startMs": 15460,
+      "endMs": 15740
+    },
+    {
+      "beat": 4,
+      "text": "at",
+      "startMs": 15740,
+      "endMs": 15940
+    },
+    {
+      "beat": 4,
+      "text": "home.",
+      "startMs": 15940,
+      "endMs": 16260
+    },
+    {
+      "beat": 5,
+      "text": "It's",
+      "startMs": 16860,
+      "endMs": 17030
+    },
+    {
+      "beat": 5,
+      "text": "in",
+      "startMs": 17030,
+      "endMs": 17150
+    },
+    {
+      "beat": 5,
+      "text": "my",
+      "startMs": 17150,
+      "endMs": 17350
+    },
+    {
+      "beat": 5,
+      "text": "bio.",
+      "startMs": 17350,
+      "endMs": 17770
+    },
+    {
+      "beat": 5,
+      "text": "Which",
+      "startMs": 18290,
+      "endMs": 18450
+    },
+    {
+      "beat": 5,
+      "text": "color",
+      "startMs": 18450,
+      "endMs": 18770
+    },
+    {
+      "beat": 5,
+      "text": "would",
+      "startMs": 18770,
+      "endMs": 18990
+    },
+    {
+      "beat": 5,
+      "text": "you",
+      "startMs": 18990,
+      "endMs": 19110
+    },
+    {
+      "beat": 5,
+      "text": "pick?",
+      "startMs": 19110,
+      "endMs": 19370
+    }
+  ]
+}
