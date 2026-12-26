@@ -31,6 +31,9 @@ export const postSchema = z
     // Requirement: option C — merged posts publish only when approved
     approved: z.boolean().default(false),
     media: z.discriminatedUnion('type', [imageMedia, carouselMedia, reelMedia]),
+    // Reels only: Instagram shows it to people who don't follow the account first, and shares it with followers
+    // (and on the profile grid) by itself if it does well
+    trial: z.boolean().optional(),
     caption: z.string().min(1),
     hashtags: z
       .array(z.string().regex(/^#[\p{L}\p{N}_]+$/u, 'hashtag must start with # and contain no spaces'))
@@ -50,7 +53,8 @@ export const postSchema = z
   .refine((p) => fullCaption(p).length <= INSTAGRAM_LIMITS.captionMaxChars, {
     message: `caption + hashtags exceed ${INSTAGRAM_LIMITS.captionMaxChars} characters`,
     path: ['caption'],
-  });
+  })
+  .refine((p) => !p.trial || p.media.type === 'reel', { message: 'only reels can be trial reels', path: ['trial'] });
 
 export type Post = z.infer<typeof postSchema>;
 

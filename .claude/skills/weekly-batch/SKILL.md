@@ -30,8 +30,8 @@ npm run plan:week -- --posts 4 --days mon,wed,thu,sun --week 2026-11-02
 
 - Use the **`scheduledAt` values exactly as printed**. They carry the correct
   US Eastern offset (`-04:00` / `-05:00`); never type an offset by hand.
-- The planner already spreads books by the rotation rules and suggests a format
-  mix (reels, carousels, single images). If the owner asked for specific books
+- The planner already spreads books by the rotation rules and suggests mostly
+  reels: 97% of the views from non-followers come from them. If the owner asked for specific books
   or formats, swap them in, then let `npm run validate` re-check rotation.
 - Show the owner the plan table before writing if they asked to approve it;
   otherwise continue.
@@ -50,8 +50,7 @@ For each planned post:
    audience only, as `brand/voice.md` says.
 4. **Write the copy with the Instagram skills:**
    - reel → `ig-reel` for the hook and the beat script (see "Story reels"
-     below): Problem → Solution → Benefit, as `brand/voice.md` "How I frame the
-     book" says
+     below): the problem first, as `brand/voice.md` "How I frame the book" says
    - carousel → `ig-carousel` for the cover and slide captions
    - every post → `ig-caption` for the caption and hashtags
    - every caption and on-image line → `ig-human` last
@@ -82,36 +81,90 @@ For each planned post:
      |---|---|
      | `spotlight` | `background` (pink/peach/butter/mint/sky/lavender), `eyebrow` ≤ 32, `headline` ≤ 60, `subline` ≤ 90, `mockup`, `badges` ≤ 3 × 28 |
      | `carousel` | 5–6 `slides`: `cover` (headline ≤ 60, image), `page` × 3–4 (caption ≤ 70, interior image), `cta` (headline ≤ 50, ≤ 3 points × 48) |
-     | `story-reel` | `backdrop` (an image of the book, shown blurred), optional `cover` (beat index), `music` (a file in `assets/audio/`) + optional `musicStart` (seconds to skip), 6–10 `beats`: `say` ≤ 90, `scene`, ≤ 2 `stickers`, ≤ 3 `emphasis` words |
+     | `story-reel` | `hook` (on-screen card: `text` ≤ 8 words), `backdrop` (an image of the book, shown blurred), optional `cover` (beat index), `music` (a file in `assets/audio/`) + optional `musicStart` (seconds to skip), 5–8 `beats`: `say` ≤ 90, `scene`, ≤ 2 `stickers`, ≤ 3 `emphasis` words |
 
 ### Story reels
 
 A story reel is told in **beats**: one spoken line each, with its own scene and
 stickers, word-synced captions and sound effects, over the book's own art
-blurred. **70–80 words over 6–10 beats ≈ 25–28 seconds.** The sample is
-`examples/queue/2026-11-11-sample-dino-story/render.json`.
+blurred. **40–56 words over 5–8 beats ≈ 18–24 seconds**, pauses included. The
+sample is `examples/queue/2026-11-11-sample-dino-story/render.json`.
 
-- `say`: the line, spoken and shown as captions. Write numbers as digits
-  ("200 pages"): the voiceover spells them out, the captions keep the digits.
-  Split joined words the way a transcript writes them ("doom scrolling").
-  **Write for breath:** the voice runs at normal speed, so pauses come from
-  punctuation — commas where a person would breathe ("Haunted houses, twisted
-  creatures, and gothic scenes"), one idea per sentence. A full stop or a
-  question mark gives the longest pause; a comma inside a list gives a short
-  one; a comma before "for …" or "by …", or "...", barely registers — end the
-  sentence instead when a pause matters. Never slow the voice down. The
-  last beat ends with exactly "You can grab the printable version right from
-  the link in my bio."
+#### The first 3 seconds decide everything
+
+On the 19 reels up to 24 Dec 2026, a median of **77% of views were gone within
+3 seconds**, people watched 3.4 s on average, and nobody shared one. They
+opened on a silent, text-free first frame, mostly uncolored art, then a line
+about the book. So the opening gets more work than the rest of the reel together.
+
+1. **`hook`** (required): the on-screen card, up from frame 1. `text` ≤ 8 words
+   and 44 characters, `emphasis` ≤ 2 words. Two short sentences are drawn as two
+   lines. It must make sense muted, without the book.
+2. **First beat**: a `color` scene with `done` 0.3–0.4, so the first frame already
+   has color and it's moving. `reveal` when the book has finished pages (some
+   mystery books have `page-NN.png` + `page-NN-finished.png`). Word searches:
+   `zoom` into the grid with a `circle` landing on a word.
+3. **First line** (`say` ≤ 12 words): the same thought as the card, said the way a
+   friend would.
+
+**Write 5 hooks and keep one.** Each one joins two things: a problem only people
+who color (or do puzzles) have, and the one thing *this* book does about it. Find
+the book's side first, in its `sellingPoints`:
+
+| What the book has | The problem it answers | Example card |
+|---|---|---|
+| Bold and easy, thick lines | Never finishing, tiny spaces | "Why you never finish a coloring page" |
+| One color (monochrome) | Can't pick colors | "This coloring book only needs 1 marker" |
+| Finished pages (mystery, by number) | Always coloring the same things | "Nobody knows what this page is yet" |
+| Very detailed line art | Books that are done too fast | "Coloring pages too easy? Try this one." |
+| Printable, print again | Afraid to ruin a page | "Ruin this coloring page. Print it again." |
+| Large print puzzles | Squinting at small letters | "A word search you can actually read" |
+| Kids' activities | "I'm bored" | "37 pages for the next 'I'm bored'" |
+
+Then check the keeper:
+
+| Check | Pass |
+|---|---|
+| **Coloring first** | Says coloring, page, book or puzzle (validate warns). Could a candle shop or a gym use it? Then it's too general |
+| **Only this book** | It wouldn't fit another book in the shop |
+| Problem or surprise | Names a problem or a claim you want explained, not a title or "Meet my…" |
+| True | The book really does it, per `product.json` |
+| Muted | The card alone makes sense |
+| Open loop | It leaves a question the next line answers |
+
+All six, or rewrite it. "You own 60 markers. You use 4." failed the first two: the
+owner found it too general. Never the same hook shape twice in a week.
+
+`ig-reel`'s `hookscore.py` only catches greetings and rambling: across our own 19
+reels its score had no link to the real skip rate. The real grade is
+`skip 3s` in `npm run insights`.
+
+**Before writing, run `npm run insights`** (read-only). Do more of what has the
+lowest `skip 3s` and longest `watched`, drop the shapes at the bottom, and tell
+the owner what you changed because of it. With under about 10 reels in the new
+style, call it a hint, not a finding.
+
+#### Fields
+
+- `say`: the line, spoken and shown as captions (the first beat shows the hook card
+  instead). Write numbers as digits ("200 pages"): the voiceover spells them out.
+  Split joined words the way a transcript writes them ("doom scrolling"). Short
+  sentences, one idea each: `npm run voiceover` adds a real pause after every full
+  stop, question mark and beat. One reel outside 145–162 words a minute? Record it
+  again with `npm run voiceover -- --post <folder> --pace 0.85` (lower is slower). All
+  of them? Change `samplePace` in `brand/voiceover.json` (0.9 now, picked by the owner; 0.65 was too slow) and have the owner listen; `speed`
+  barely changes it.
 - `emphasis`: up to 3 words of `say` drawn in yellow — the word that matters.
 - Scenes (`scene.kind`):
 
   | Scene | Fields | Use it for |
   |---|---|---|
-  | `zoom` | `image`, `from`/`to` = `[x, y, scale]` (x, y 0–1 on the image, scale 1–4) | the hook on a detail; any "look at this" line. Two beats zooming on the same image read as one shot (start the second at the first's `to`) |
+  | `color` | `image` (a line-art page), `palette` (1–6 hex colors), `done` (0–0.9 already colored), optional `from`/`to` as in `zoom` | the hook, "your turn", any page: it gets colored in shape by shape. Best on bold outlines; look at the result, fine detail can come out patchy. Monochrome books: a palette of 1 |
+  | `reveal` | `from`, `to` | line art → the book's own finished page or colored mockup |
+  | `zoom` | `image`, `from`/`to` = `[x, y, scale]` (x, y 0–1 on the image, scale 1–4) | "look at this" on a detail. Two beats zooming on the same image read as one shot (start the second at the first's `to`) |
   | `pages` | `images` (2–4) | "look inside", variety |
-  | `cover` | `image` (a mockup) | the reveal: "Meet …" |
-  | `contrast` | `before`, `after` (≤ 40 each) | the problem → better habit ("Doom scrolling at 1 am" → "One page before bed") |
-  | `reveal` | `from`, `to` | line art → colored. **Only when a mockup really shows that page colored** |
+  | `cover` | `image` (a mockup) | the book itself, once |
+  | `contrast` | `before`, `after` (≤ 40 each) | the problem → the easier way |
   | `cta` | `image`, `title` ≤ 50, `points` ≤ 2 × 28 | always the last beat |
 
 - Stickers (≤ 2 per beat; add `"on": "<word of say>"` to land it as that
@@ -119,36 +172,32 @@ blurred. **70–80 words over 6–10 beats ≈ 25–28 seconds.** The sample is
   `chips` (≤ 3 × 22, from `sellingPoints`), `stamp` (≤ 28, slams down),
   `pill` (≤ 28, the payoff: "Found them all!"), `checks` (≤ 4 items that tick
   one by one), `circle` (`x`, `y`, `r` on a zoom scene's image).
-- **The arc** — use it as a shape, not a template:
-  1. **Hook** — `zoom` into the most striking detail + a question or a dare
-  2. **Contrast** — the problem, struck out (`contrast`)
-  3. **Reveal** — `cover` + `count` sticker
-  4. **Benefits** — `pages` or `zoom` + `chips`
-  5. **Your turn** — the reader acts: the niche move below
-  6. **Payoff** — `pill`, `checks` or `reveal`
-  7. **CTA** — `cta` + the spoken CTA
-
-  Hook + Contrast are the Problem, Reveal + Benefits the Solution, Your turn +
-  Payoff the Benefit (`brand/voice.md` "How I frame the book").
-- **Niche moves.** Invent within the book's niche every week; these are
-  starting points, never repeat last week's hook:
+- **The arc**: hook (the problem) → why it happens or what it feels like → the
+  easier way (the book's pages, not its title) → your turn, one tiny action → what
+  you get (`count`) → CTA. Name the book after the halfway mark.
+- **CTA**: "It's in my bio." plus a question worth answering or a reason to send the
+  reel to someone. Never reuse a line from a recent reel (validate warns).
+- **Niche moves.** Invent within the book's niche every week:
 
   | Niche | Your turn | Payoff / stickers |
   |---|---|---|
-  | Horror | "Pick your monster": zoom across 2–3 creatures, a `circle` on each | `stamp`: "Not for the faint-hearted" |
-  | Florals, cozy, winter | "Pick your palette": `chips` of colour words | `reveal` line art → colored mockup, if one exists |
-  | Color by number | zoom on the numbers | `reveal` numbered page → colored mockup |
+  | Horror | "Pick your monster" | `stamp`: "Not for the faint-hearted" |
+  | Florals, cozy, winter | "Pick 3 colors": `color` with exactly those 3 | the colored page |
+  | Mystery, color by number | "Guess before it's done" | `reveal` to the finished page |
   | Word search, puzzles | `circle` on found words | `checks`, `pill`: "Found them all!" |
   | Kids' workbooks | `checks` ticking off the activities | `pill`: "Done before snack time" |
-  | Christmas, seasonal | the season's ritual ("Advent evenings") | `stamp` with the season + `count` |
 
+- **Reel captions are short**: the hook's thought in one line, one or two lines
+  about the book, "Link in bio". Under 300 characters.
+- **Trial reels**: `"trial": true` in `post.json` shows the reel to people who don't
+  follow the account first; Instagram shares it with followers by itself if it does
+  well. Not tested live yet: only use it once the owner says so.
 - No `music` by default: the owner prefers the voice alone. Add it only when
-  the owner asks, with a track from `assets/audio/` (never the `sfx/` folder);
-  loudness is evened out at render and the music dips under the voice on its
-  own.
+  the owner asks, with a track from `assets/audio/` (never the `sfx/` folder).
 - Pick `backdrop` for mood: a busy, colorful image of the book blurs into a
   rich backdrop; a mostly-white page gives grey.
-- Facts on stickers and scenes follow the same rules as captions.
+- Facts on stickers and scenes follow the same rules as captions. A `color` scene
+  shows what the viewer could do with a page; never say the book comes colored.
 
 ## 4. Render and check
 
@@ -176,7 +225,8 @@ blurred. **70–80 words over 6–10 beats ≈ 25–28 seconds.** The sample is
 3. **Look at the output**: every carousel slide and single image
    (`sips -Z 700` copies), and for reels the cover plus one frame per second
    (`npx remotion ffmpeg -ss <s> -i media/reel.mp4 -frames:v 1 -s 270x480
-   <scratchpad>/f_<s>.jpg`, tiled into a contact sheet with sharp). Check: every
+   <scratchpad>/f_<s>.jpg`, tiled into a contact sheet with sharp). Check: the
+   first frame alone would stop you (hook readable, color on the page), every
    beat shows what its line says, stickers don't cover the detail being talked
    about, captions readable, nothing cut off, the right pages. Fix
    `render.json`, re-run the voiceover if a `say` changed, and re-render until

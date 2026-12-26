@@ -43,6 +43,20 @@ describe('InstagramClient', () => {
     });
   });
 
+  it('marks a trial reel the way Meta documents it', async () => {
+    const seen: Seen[] = [];
+    await client(() => ({ json: { id: 'c-1' } }), seen).createReel({ videoUrl: 'https://cdn.test/r.mp4', caption: 'Hi', shareToFeed: true, trial: true });
+    assert.equal(seen[0]!.body!.get('media_type'), 'REELS');
+    assert.deepEqual(JSON.parse(seen[0]!.body!.get('trial_params')!), { graduation_strategy: 'SS_PERFORMANCE' });
+  });
+
+  it('reads insights and leaves out metrics without data', async () => {
+    const seen: Seen[] = [];
+    const api = client(() => ({ json: { data: [{ name: 'views', values: [{ value: 78 }] }, { name: 'shares', values: [] }] } }), seen);
+    assert.deepEqual(await api.insights('m-1', ['views', 'shares']), { views: 78 });
+    assert.match(seen[0]!.url, /\/v25\.0\/m-1\/insights\?metric=views%2Cshares/);
+  });
+
   it('omits unset optional parameters', async () => {
     const seen: Seen[] = [];
     await client(() => ({ json: { id: 'c-2' } }), seen).createImage({ imageUrl: 'https://cdn.test/a.jpg', carouselItem: true });

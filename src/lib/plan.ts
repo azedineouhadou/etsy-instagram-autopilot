@@ -16,16 +16,16 @@ export type PlannedPost = {
 const DAY_MS = 86_400_000;
 
 /**
- * Format mix for a week: reels reach non-followers, carousels earn saves, spotlights are cheap filler.
- * Interleaved so the same format doesn't land on consecutive days.
+ * Format mix for a week: mostly reels, plus one carousel once there are 3 posts. In Nov–Dec 2026, 97% of the
+ * views from people who don't follow the account came from reels, 3% from carousels and single images together,
+ * and the followers date from the account's earlier life as a dog page. Single images are only made on request.
  */
 export function formatMix(count: number): Format[] {
   const want: Record<Format, number> = {
-    reel: count >= 4 ? 2 : 1,
-    carousel: count >= 3 ? 2 : count >= 2 ? 1 : 0,
+    reel: count >= 3 ? count - 1 : count,
+    carousel: count >= 3 ? 1 : 0,
     spotlight: 0,
   };
-  want.spotlight = Math.max(0, count - want.reel - want.carousel);
   const order: Format[] = ['reel', 'carousel', 'spotlight'];
   const mix: Format[] = [];
   while (mix.length < count) {

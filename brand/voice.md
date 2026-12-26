@@ -48,17 +48,18 @@ Approved shop voice for the instagram-agent skills. This is the source of truth;
 - **Voiceover or to-camera:** Reels use a warm AI voiceover and sound effects,
   no background music (tried four tracks on the horror reel in Nov 2026: the
   voice alone sounded better). Single images and carousels stay text only.
-- **Pace:** Natural speed (1.0). Slowing the voice down made it sound robotic,
-  so the pauses come from the script instead: commas where a person would
-  breathe, "..." before a reveal, one idea per sentence. About 3 words a
-  second: story reels are 70–80 words over 6–10 short beats, about 25–28
-  seconds, with word-by-word captions. (Older page-flip reels were 44–48 words, 18–20 seconds.)
+- **Pace:** Relaxed but not slow: about 156 words a minute, pauses
+  included (145–162 is fine). 164 felt too fast and 127 too slow. The voice copies the pace of the sample
+  it imitates, so `npm run voiceover` slows the sample first (`samplePace` in
+  `brand/voiceover.json`); `speed` barely changes the words. Story reels are
+  40–56 words over 5–8 beats, about 18–24 seconds. Fewer words beats faster words.
 
 ## How I frame the book
 
 Reels, captions and carousels all follow Problem → Solution → Benefit. On a story
-reel the beats carry it: hook and contrast are the problem, the reveal and
-benefits the solution, "your turn" and the payoff the benefit, then the CTA.
+reel the hook **is** the problem, told as a moment the viewer recognizes from
+their own life; the book only shows up as the answer to it. Never open on the
+book, its page count or "Meet my…".
 Pick the audience as in "Who I am".
 
 **Kids' books (write to parents)**
@@ -73,7 +74,12 @@ Pick the audience as in "Who I am".
 
 **Adult books**
 
-- **Problem:** brain rot, doomscrolling, burnout at the end of the day.
+- **Problem:** a **coloring** problem (or a puzzle one, for puzzle books), never a
+  general one: pages you never finish, spaces too tiny for your markers, not
+  knowing which colors go together, a book too pretty to start, ruining page one,
+  a shelf of half-colored books. Everyone scrolls and everyone is tired; only
+  people who color know these. Doomscrolling: at most one reel in four, and the
+  hook still says "color".
 - **Solution:** an easy, enjoyable reset away from the phone.
 - **Benefit:** stress relief, mindful time, disconnecting from the digital world,
   sparking lost creativity.
@@ -117,8 +123,9 @@ Real numbers only. As of October 2026 — refresh when they change.
 ## The ask
 
 - **My keyword CTA, if I use one:** none — "link in bio"
-- **Spoken CTA (reel voiceovers only):** the voiceover ends "You can grab the
-  printable version right from the link in my bio." Captions and the on-screen
-  button still say "Link in bio".
+- **Spoken CTA (reel voiceovers only):** short, and different each time: "It's in
+  my bio" plus one easy question or a reason to send it ("Which color goes
+  first?", "Send this to the friend with all the markers."). Captions and the
+  on-screen button still say "Link in bio".
 - **What the keyword sends them:** n/a
 - **Where my link goes:** https://www.etsy.com/shop/PixoraPrintsCrafts

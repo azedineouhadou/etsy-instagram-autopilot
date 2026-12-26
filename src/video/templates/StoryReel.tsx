@@ -1,9 +1,11 @@
 import { useMemo, type ReactNode } from 'react';
 import { AbsoluteFill, Audio, Img, interpolate, Sequence, staticFile, useCurrentFrame } from 'remotion';
-import type { BeatSpec, StoryReelProps, StoryTiming } from '../../render/spec';
+import type { BeatSpec, ColorLayer, StoryReelProps, StoryTiming } from '../../render/spec';
 import { productSrc } from '../components';
 import { Captions } from '../story/Captions';
-import { ContrastScene, CoverScene, CtaScene, PagesScene, RevealScene, ZoomScene } from '../story/scenes';
+import { HookCard } from '../story/HookCard';
+import { SCENE_SHIFT } from '../story/layout';
+import { ColorScene, ContrastScene, CoverScene, CtaScene, PagesScene, RevealScene, ZoomScene } from '../story/scenes';
 import { CircleMark, Sticker } from '../story/stickers';
 import { beatStarts, musicVolumes, OVERLAP, SFX_LEVELS, sfxCues, silentTiming, stickerFrame, totalFrames } from '../story/timeline';
 import { theme } from '../theme';
@@ -13,7 +15,7 @@ import { theme } from '../theme';
  * word-synced captions and sound effects, over a blurred backdrop made from the book's own art.
  */
 export const StoryReel: React.FC<StoryReelProps & { sfx?: boolean }> = (props) => {
-  const { productDir, backdrop, beats, voiceoverSrc, musicSrc, sfx = false } = props;
+  const { productDir, backdrop, hook, beats, voiceoverSrc, musicSrc, colorLayers = {}, sfx = false } = props;
   const timing = useMemo(() => props.timing ?? silentTiming(beats), [props.timing, beats]);
   const music = useMemo(() => (musicSrc ? musicVolumes(timing) : []), [musicSrc, timing]);
   const starts = beatStarts(timing.beats);
@@ -27,7 +29,11 @@ export const StoryReel: React.FC<StoryReelProps & { sfx?: boolean }> = (props) =
         // Each beat stays OVERLAP frames into the next, under it, while the next one fades in
         <Sequence key={i} from={starts[i]} durationInFrames={timing.beats[i]! + (i < beats.length - 1 ? OVERLAP : 0)}>
           <BeatShell fade={i > 0}>
-            <Beat beat={beat} index={i} timing={timing} src={src} />
+            {/* The opening scene sits lower, under the hook card */}
+            <AbsoluteFill style={{ top: i === 0 ? SCENE_SHIFT : 0 }}>
+              <Beat beat={beat} index={i} timing={timing} src={src} layers={colorLayers[i] ?? []} />
+            </AbsoluteFill>
+            {i === 0 && <HookCard {...hook} />}
           </BeatShell>
         </Sequence>
       ))}
@@ -46,7 +52,9 @@ export const StoryReel: React.FC<StoryReelProps & { sfx?: boolean }> = (props) =
 
 export const storyReelFrames = (props: Pick<StoryReelProps, 'beats' | 'timing'>) => totalFrames((props.timing ?? silentTiming(props.beats)).beats);
 
-const Beat: React.FC<{ beat: BeatSpec; index: number; timing: StoryTiming; src: (path: string) => string }> = ({ beat, index, timing, src }) => {
+type BeatProps = { beat: BeatSpec; index: number; timing: StoryTiming; src: (path: string) => string; layers: ColorLayer[] };
+
+const Beat: React.FC<BeatProps> = ({ beat, index, timing, src, layers }) => {
   const length = timing.beats[index]!;
   const { scene } = beat;
   const at = beat.stickers.map((s, k) => stickerFrame(s, k, index, timing));
@@ -64,6 +72,9 @@ const Beat: React.FC<{ beat: BeatSpec; index: number; timing: StoryTiming; src: 
           }
         />
       );
+      break;
+    case 'color':
+      view = <ColorScene {...scene} src={src} length={length} layers={layers} />;
       break;
     case 'pages':
       view = <PagesScene {...scene} src={src} length={length} />;

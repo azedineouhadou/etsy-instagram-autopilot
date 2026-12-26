@@ -110,7 +110,7 @@ queue/<YYYY-MM-DD>-<name>/
 |---|---|---|
 | `spotlight` | 1 image, 1080×1350 | headline ≤ 60 chars, up to 3 badges |
 | `carousel` | 2–6 slides (aim for **5–6**) | cover → pages → closing slide |
-| `story-reel` | 1080×1920 video + cover, about 25–28 s, voiced | 6–10 beats, 70–80 words: one line per beat, each with its own scene (zoom, pages, cover, contrast, reveal, CTA) and up to 2 stickers; word-by-word captions and sound effects; optional background music (off by default) |
+| `story-reel` | 1080×1920 video + cover, about 18–24 s, voiced | an on-screen hook from the first frame (≤ 8 words), then 5–8 beats, 40–56 words: one line per beat, each with its own scene (a page being colored in, reveal, zoom, pages, cover, contrast, CTA) and up to 2 stickers; word-by-word captions and sound effects; optional background music (off by default) |
 | `page-flip-reel` | older reels only: 18–20 s, 3 scenes | hook ≤ 48 chars, 2–6 pages, voiceover 44–48 words |
 
 - **Times are US Eastern** with the offset for that date: `-04:00` until
@@ -133,6 +133,7 @@ queue/<YYYY-MM-DD>-<name>/
 | `npm run validate` | Checks books and posts — must end with `✓ valid` |
 | `npm run publish` | **Dry run**: shows what would be posted now (`-- --now <date>` to preview later) |
 | `npm run publish -- --live` | Really publishes due posts from your computer (needs `.env`) |
+| `npm run insights` | How every published post did, best first: views against your normal, % gone in 3 seconds, watch time, shares, saves. Read-only, needs `.env` |
 | `npm run ig:whoami` | Checks the Instagram token in `.env` |
 | `npm test` / `npm run typecheck` | Automated tests / type check |
 | `npm run studio` | Opens the templates in a browser to preview and tweak |
@@ -167,6 +168,10 @@ variable `INSTAGRAM_API_VERSION = v25.0`.
 | `no usable take` | The voice kept misreading the script. Reword the tricky line or check the voice in VoiceStudio |
 | `pages line is too short` | Lengthen the voiceover's `pages` line or use fewer pages |
 | `voiceover out of date` | A story reel's line changed after recording: run `npm run voiceover -- --post <folder>` again, then render |
+| `warn … voice runs at N words a minute` | Lower `samplePace` in `brand/voiceover.json` (raise it if too slow) and run the voiceover again |
+| `warn … could sell anything` | The on-screen hook doesn't mention coloring, a page, a book or a puzzle: rewrite it |
+| `warn … opens on a "zoom" scene` | Start the reel with a `color` or `reveal` scene so there's color on the first frame |
+| `only N closed shape(s) to color` | That page's outlines have gaps: pick another page for the `color` scene |
 | `beat N is only … frames` | That beat's line is too short to show its scene: lengthen it or merge it into the next beat |
 | `… is not a word of say` | An `emphasis` word or a sticker's `on` word isn't in that beat's line — check the spelling |
 | `music assets/audio/… not found` | The `music` file name in `render.json` doesn't match a file in `assets/audio/` |
@@ -184,10 +189,10 @@ Ask Claude to read the failed run's log — it can see GitHub Actions runs.
 |---|---|
 | Colours, fonts, logo, handle | `brand/brand.json`, `brand/logo.png` |
 | How captions and voiceovers sound, words to avoid, proof numbers | `brand/voice.md` |
-| Reel voice and speed | `brand/voiceover.json` (the voice lives in VoiceStudio on this computer; on a new computer make it again and update `profileId`) |
+| Reel voice, speed and pauses | `brand/voiceover.json` (the voice lives in VoiceStudio on this computer; on a new computer make it again and update `profileId`) |
 | Posting days and times | `brand/schedule.json` |
 | Rotation rules | `src/lib/rotation.ts` (`MIN_GAP_DAYS`, `MAX_PER_WEEK`) |
-| Carousel length, story reel beats and words | `src/schemas/content-rules.ts` |
+| Carousel length, story reel hook, beats, words and pace | `src/schemas/content-rules.ts` |
 | Reel sound effects | `assets/audio/sfx/` (royalty-free only); how loud each plays: `SFX_LEVELS` in `src/video/story/timeline.ts` |
 | Reel background music | tracks in `assets/audio/` (royalty-free, commercial use allowed); how loud under the voice and in pauses: `MUSIC_LEVELS` in `src/video/story/timeline.ts` |
 | Story reel look: scenes, stickers, captions | `src/video/story/` |
@@ -197,9 +202,9 @@ Ask Claude to read the failed run's log — it can see GitHub Actions runs.
 ## Roadmap
 
 Tick a box when a step is done. Claude ticks its own steps.
-**Next up:** make one voiced story reel for a real book, listen to it (voice,
-caption sync, sound-effect levels) and approve the look; from then on
-`/weekly-batch` makes every reel a story reel.
+**Next up:** publish the first reels in the new style (hook card, page being
+colored in, slower voice) and compare their `skip 3s` in `npm run insights` with
+the old median of 77%.
 
 ### Done
 
@@ -232,6 +237,11 @@ caption sync, sound-effect levels) and approve the look; from then on
 - [x] Voiceovers for reels: script per book, spoken by a local VoiceStudio voice, scenes timed to the voice — Owner + Claude
 - [x] Story reels: one beat per spoken line, word-synced captions, stickers that land on cue words, blurred book backdrop, sound effects — Claude
 - [ ] Approve the story reel look on a voiced reel for a real book — Owner
+- [x] Stronger openings: on-screen hook from the first frame, pages that get colored in, real pauses in the voice — Claude
+- [x] `npm run insights`: skip rate, watch time, shares and saves per post — Claude
+- [ ] Clean up the profile: bio, category, the old "Frenchies" and "Features" highlights — Owner
+- [ ] Test one trial reel live (shown to non-followers first) — Owner says when, Claude prepares
+- [ ] After 10 reels in the new style: keep this account or start a fresh one — Owner + Claude
 - [ ] "What you get" carousel slide (page count, sizes, format) and seasonal templates — Claude
 - [ ] Decide whether to keep the rendered example media (~3.6 MB) — Owner
 - [ ] Monthly `ig-audit` on Instagram insights: what to make more of — Owner + Claude

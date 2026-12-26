@@ -84,6 +84,7 @@ async function createContainer(post: Post, deps: PublishDeps): Promise<string> {
         coverUrl: post.media.cover ? mediaUrl(post.media.cover) : undefined,
         caption,
         shareToFeed: post.media.shareToFeed,
+        trial: post.trial,
       });
   }
 }

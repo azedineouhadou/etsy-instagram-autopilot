@@ -3,6 +3,7 @@ import { basename, extname, join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { loadPosts, loadProducts, type Loaded } from '../lib/library.js';
 import { findRotationIssues } from '../lib/rotation.js';
+import { wordsPerMinute } from '../lib/pauses.js';
 import { readStoryVoiceover } from '../lib/voiceover.js';
 import { captionWords, renderSpec, type StoryReelSpec } from '../render/spec.js';
 import { CONTENT_RULES, findBannedPhrases } from '../schemas/content-rules.js';
@@ -92,12 +93,45 @@ function checkStoryReel(owner: string, dir: string, spec: StoryReelSpec) {
   if (spec.beats.length < minBeats || spec.beats.length > maxBeats) {
     warnings.push(`${owner}: ${spec.beats.length} beats — aim for ${minBeats} to ${maxBeats}`);
   }
-  if (words < minWords || words > maxWords) warnings.push(`${owner}: voiceover is ${words} words — aim for ${minWords} to ${maxWords} (about 25–28 s)`);
+  if (words < minWords || words > maxWords) warnings.push(`${owner}: voiceover is ${words} words — aim for ${minWords} to ${maxWords} (about 18–24 s)`);
+  checkOpening(owner, spec);
+  for (const [i, say] of says.entries()) {
+    const before = recentLines.get(say.toLowerCase());
+    if (before) warnings.push(`${owner}: beat ${i + 1} repeats a line from ${before} word for word: "${say}"`);
+  }
   if (spec.music && !existsSync(join(root, 'assets/audio', spec.music))) errors.push(`${owner}: music assets/audio/${spec.music} not found`);
   if (spec.voiced) {
-    const { problem } = readStoryVoiceover(dir, says);
+    const { problem, timing } = readStoryVoiceover(dir, says);
+    const pace = timing ? wordsPerMinute(timing.words) : 0;
+    const [slow, fast] = CONTENT_RULES.storyPace;
+    if (pace && (pace < slow || pace > fast)) warnings.push(`${owner}: voice runs at ${pace} words a minute — aim for ${slow} to ${fast} (brand/voiceover.json "samplePace")`);
     if (problem) errors.push(`${owner}: ${problem} — run npm run voiceover -- --post ${basename(dir)}, then render`);
   }
+}
+
+/** What people see and hear before they decide to swipe: 77% of views were gone in 3 s on the reels up to Dec 2026 */
+function checkOpening(owner: string, { beats, hook }: StoryReelSpec) {
+  if (!CONTENT_RULES.hookNiche.test(hook.text)) {
+    warnings.push(`${owner}: hook "${hook.text}" could sell anything — name the coloring book, the page or the puzzle in it`);
+  }
+  const first = beats[0]!;
+  const words = captionWords(first.say).length;
+  if (words > CONTENT_RULES.hookSayMaxWords) warnings.push(`${owner}: first line is ${words} words — keep it to ${CONTENT_RULES.hookSayMaxWords}`);
+  if (first.scene.kind !== 'color' && first.scene.kind !== 'reveal') {
+    warnings.push(`${owner}: opens on a "${first.scene.kind}" scene — start with "color" or "reveal" so color is moving on the first frame (puzzle books: fine as is)`);
+  }
+}
+
+/** Spoken lines of the last few published story reels, with the post they came from */
+function publishedLines(posts: Loaded<Post>[]): Map<string, string> {
+  const lines = new Map<string, string>();
+  for (const { dir, folder } of posts.slice(-15)) {
+    const path = join(dir, 'render.json');
+    if (!existsSync(path)) continue;
+    const { beats = [] } = JSON.parse(readFileSync(path, 'utf8')) as { beats?: { say: string }[] };
+    for (const { say } of beats) lines.set(say.toLowerCase(), folder);
+  }
+  return lines;
 }
 
 function valid<T>(items: Loaded<T>[]): (Loaded<T> & { value: T })[] {
@@ -112,6 +146,8 @@ for (const p of loadedProducts.filter((p) => p.pending)) {
 const products = valid(loadedProducts);
 const queued = valid(loadPosts(root, 'queue'));
 const published = valid(loadPosts(root, 'published'));
+
+const recentLines = publishedLines(published);
 
 const listingIds = new Set(products.map((p) => p.value.listingId));
 products.forEach(checkProduct);
